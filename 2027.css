@@ -1,0 +1,88 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css");
+/* Palette and typography observed on seungsu.com, 2026-12-04.
+   Shared only by the 2027 workspace and its independent project pages. */
+:root {
+  --bg0:#f6eedc;--bg1:#f6eedc;--bg2:#f6eedc;--panel:#fffcf4;
+  --ink:#1b1a17;--muted:#706759;--line:#d7cfbc;--accent:#ffda44;
+  --accent-soft:#fff2b5;--head:#eee5cf;--shadow:3px 4px 0 #24201b;
+  --radius:16px;--font-ui:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --font-display:var(--font-ui);
+}
+html {scroll-behavior:smooth;scroll-padding-top:90px}
+html,body {background:#f6eedc;color:var(--ink);font-family:var(--font-ui)}
+body {padding:0 24px 36px;background-image:radial-gradient(#c6b99a66 .7px,transparent .7px);background-size:16px 16px;font-size:16px}
+.app {max-width:1520px;gap:28px}
+.year-nav {max-width:1520px;margin:0 auto 36px;min-height:66px;display:flex;align-items:center;gap:34px;border-bottom:2px solid #29251f;background:#fbf6ea;padding:0 18px}
+.year-nav a {color:var(--ink);text-decoration:none;font-size:14px;font-weight:700}
+.wordmark {font-size:20px!important;font-weight:850!important;letter-spacing:-.6px;white-space:nowrap}
+.wordmark span {font-size:14px;color:var(--muted);font-weight:500}
+.section-links,.year-links {display:flex;align-items:center;gap:24px}
+.year-links {margin-left:auto;gap:8px}
+.year-links a {padding:8px 13px;border:1.5px solid transparent;border-radius:8px}
+.year-links [aria-current] {background:var(--accent);border-color:var(--ink);box-shadow:2px 2px 0 var(--ink)}
+.year-nav a:hover {text-decoration:underline;text-underline-offset:5px}
+.topbar {background:transparent;box-shadow:none;border:0;border-radius:0;padding:4px 4px 8px;gap:24px;align-items:center}
+.brand .eyebrow {margin:0 0 13px;font-size:12px;letter-spacing:.14em;font-weight:800;color:#766b56}
+.brand h1 {font-size:clamp(32px,4vw,52px);font-weight:850;letter-spacing:-.055em;line-height:1.15;color:var(--ink)}
+.brand h1 mark {color:inherit;background:linear-gradient(transparent 48%,#ffda44 48%);padding:0 5px}
+.brand p {font-size:16px;line-height:1.6;margin-top:14px;color:var(--muted)}
+.top-actions {gap:12px}
+.sync-pill {font-size:13px;background:#fffaf0;border:1px solid #d3c8ae;padding:8px 12px;color:#4a4439}
+.panel {border:2px solid #29251f;border-radius:16px;padding:22px 24px 20px;box-shadow:3px 4px 0 #29251f;background:#fffcf4;scroll-margin-top:30px}
+.panel-head {gap:14px;margin-bottom:20px}
+.panel-head h2 {font-family:var(--font-ui);font-size:24px;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
+.panel-head .meta {font-size:14px}
+#sec-projects .panel-head h2:before {content:"";display:inline-block;width:10px;height:25px;background:#ffda44;margin-right:12px;vertical-align:-3px}
+button {font-size:14px;line-height:1.3;min-height:34px;border:1.5px solid #b8ad94;border-radius:8px;background:#fffcf4;color:#29251f;padding:8px 12px;font-weight:700}
+button:hover {background:#fff0ac;border-color:#29251f}
+button.primary {background:#ffda44;border-color:#29251f;color:#1b1a17;box-shadow:2px 2px 0 #29251f}
+button.primary:hover {background:#ffe76d;filter:none}
+button:active {transform:translateY(1px);box-shadow:none}
+button:focus-visible,a:focus-visible {outline:3px solid #a56c00;outline-offset:4px}
+#btn-reload-seed {font-size:13px;background:transparent;color:var(--muted)}
+.table-wrap {border-radius:8px;border:1px solid #d7cfbc;overflow-x:auto}
+table.data {font-size:14px;line-height:1.65;min-width:800px}
+#tbl-projects {min-width:1350px}
+table.data th,table.data td {border-color:#d7cfbc;padding:11px 10px}
+table.data thead th {background:#eee5cf;color:#332c22;font-weight:750}
+table.data thead .sub th {background:#f5eedf;color:#665b48;font-size:13px}
+table.data td.cat {background:#f5edd9;color:#403722;font-weight:750}
+table.data td {background:#fffcf4}
+table.data tbody tr:hover td:not(.cat) {background:#fff8df}
+table.data .row-ctrl {background:#f7f0df;width:48px}
+table.data .row-ctrl button,table.data .row-ctrl .btn-stack button {font-size:13px;min-width:30px;min-height:28px;padding:3px 6px}
+td.project-name {color:#55400d;font-weight:750;text-decoration:underline;text-decoration-color:#d6bd57;text-underline-offset:4px}
+table.data td[contenteditable=true]:focus,.year-title:focus,.field-input:focus {outline:2px solid #b78609;outline-offset:-2px;background:#fff4bf}
+.col-resizer:hover,.col-resizer.active {background:#e6bd33}
+.hint,.note {font-size:13px;line-height:1.7;color:#766b56}
+.hint {margin-top:15px}
+.note {padding:4px 2px;text-align:left;display:flex;gap:8px;align-items:center}
+.note a {margin-left:auto;color:#64583e}
+.modal {background:#fffcf4;border:2px solid #29251f;border-radius:16px;box-shadow:5px 6px 0 #29251f}
+.modal h3 {font-family:var(--font-ui);font-weight:800;color:#1b1a17}
+.modal p,.field label {font-size:14px}
+.back-link {color:#66511c;font-size:14px}
+.field-label {font-size:14px;color:#665b48}
+.field-input {background:#fffcf4;border-color:#d7cfbc;font-size:16px}
+@media(max-width:800px) {
+ body {padding:0 12px 24px}
+ .year-nav {padding:12px 2px;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+ .wordmark {font-size:18px!important}
+ .wordmark span {display:none}
+ .section-links {gap:16px;order:3;width:100%;border-top:1px solid #d7cfbc;padding-top:12px}
+ .topbar {padding:0 2px;align-items:flex-start}
+ .brand p {font-size:15px}
+ .panel {padding:18px 12px 15px;border-radius:12px;box-shadow:2px 3px 0 #29251f}
+ .panel-head h2 {font-size:21px}
+ .app {gap:24px}
+ .note {flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.app,.panel {min-width:0}
+.graph-layout {grid-template-columns:minmax(0,1fr) 118px;min-width:0}
+.graph-stage {min-width:0;max-width:100%;background:repeating-linear-gradient(0deg,transparent,transparent 23px,#d7cfbc80 24px),repeating-linear-gradient(90deg,transparent,transparent 23px,#d7cfbc80 24px),#faf3e1}
+.goal-idx {color:#6c4d00;background:#fff0b8!important}
+.goal-table th {background:#eee5cf;color:#332c22}
+.graph-toolbar {background:#f5eedf;border-color:#d7cfbc}
+@media(max-width:700px){.graph-layout{grid-template-columns:minmax(0,1fr)}}
+.graph-stage {min-width:0!important}
