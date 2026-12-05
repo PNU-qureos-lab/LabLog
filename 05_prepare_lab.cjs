@@ -2,12 +2,12 @@ const fs=require('node:fs');
 const nav='<nav class="lab-nav" aria-label="주 메뉴"><a class="lab-word" href="lab.html">QureosLab<span> / PNU</span></a><div><a href="lab.html#research">Research</a><a href="lab-papers.html">Papers</a><a href="lab-service.html">Service</a><a href="lab.html#people">People</a></div></nav>';
 for(const name of ['papers','service']){
  let s=fs.readFileSync(name+'.html','utf8');
- s=s.replace(/<nav class="nav"[\s\S]*?<\/nav>/,nav).replace('</head>','<link rel="stylesheet" href="lab.css"></head>');
+ s=s.replace(/<nav class="nav"[\s\S]*?<\/nav>/,nav).replace('</head>','<link rel="stylesheet" href="lab.css?v=20261205-portraits2"></head>');
  s=s.replaceAll('href="papers.html"','href="lab-papers.html"').replaceAll('href="service.html"','href="lab-service.html"').replaceAll('href="index.html"','href="lab.html"');
  s=s.replace(/<footer>[\s\S]*?<\/footer>/,'<footer class="lab-footer"><strong>QureosLab</strong><span>부산대학교 · 정량적 원격탐사 연구실</span><a href="lab.html">연구실 홈</a></footer>');
  fs.writeFileSync('lab-'+name+'.html',s);
 }
-const html='<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QureosLab | 부산대학교 정량적 원격탐사 연구실</title><meta name="description" content="위성, 항공기, 드론으로 지구를 관측하고 정량적으로 이해하는 부산대학교 정량적 원격탐사 연구실. 연구, 논문, 학술활동과 구성원을 만나보세요."><link rel="stylesheet" href="lab.css"></head><body class="lab-home"><a class="skip" href="#main">본문으로 이동</a><div class="lab-shell">'+nav+`
+const html='<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QureosLab | 부산대학교 정량적 원격탐사 연구실</title><meta name="description" content="위성, 항공기, 드론으로 지구를 관측하고 정량적으로 이해하는 부산대학교 정량적 원격탐사 연구실. 연구, 논문, 학술활동과 구성원을 만나보세요."><link rel="stylesheet" href="lab.css?v=20261205-portraits2"></head><body class="lab-home"><a class="skip" href="#main">본문으로 이동</a><div class="lab-shell">'+nav+`
 <main id="main">
 <header class="lab-hero">
  <div class="hero-copy"><p class="eyebrow">PUSAN NATIONAL UNIVERSITY</p><h1>지구를 관측하고,<br><mark>정량적으로 이해합니다.</mark></h1><p class="lab-en">Lab for Quantitative Remote Sensing</p><p class="lab-intro">위성·항공기·드론에서 얻은 관측 자료로<br>지표와 바다의 물리·화학·생물학적 변수를 연구합니다.</p><div class="lab-actions"><a class="lab-button yellow" href="#research">연구 분야 살펴보기</a><a class="lab-button" href="lab-papers.html">Papers</a></div></div>
@@ -20,7 +20,7 @@ const html='<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta nam
 </section>
 <section class="lab-records" aria-label="연구실적과 학술활동"><a class="record-card paper-card" href="lab-papers.html"><div><p class="eyebrow">PUBLICATIONS</p><h2>Papers</h2><p>논문, 학회 발표, 보고서.<br>연구의 질문과 결과를 기록합니다.</p></div><span class="card-action">연구실적 검색하기</span></a><a class="record-card service-card" href="lab-service.html"><div><p class="eyebrow">ACADEMIC &amp; PROFESSIONAL</p><h2>Service</h2><p>학회와 위원회, 국제협력.<br>학문과 사회를 연결하는 활동입니다.</p></div><span class="card-action">학술활동 살펴보기</span></a></section>
 <section id="people"><div class="section-heading"><div><p class="eyebrow">PEOPLE</p><h2>함께 연구하는 사람들</h2></div></div>
-<article class="professor"><img src="lab-professor.jpg" alt="김원국 교수"><div><p class="eyebrow">PRINCIPAL INVESTIGATOR</p><h3>김원국 <span>Wonkook Kim</span></h3><p>부산대학교 사회환경시스템공학과<br>정량적 원격탐사 연구실</p><ul><li>서울대학교 토목공학 학사</li><li>Purdue University · Civil Engineering / Geomatics 석사·박사</li><li>University of Maryland · NOAA/NESDIS 연구 경력</li><li>한국해양과학기술원 해양위성센터 선임연구원 경력</li></ul><div class="lab-actions"><a href="mailto:wonkook@pusan.ac.kr">wonkook@pusan.ac.kr</a><a href="https://orcid.org/0000-0002-3237-9794" target="_blank" rel="noopener">ORCID</a></div></div></article>
+<article class="professor"><img src="lab-professor-cartoon.png" alt="김원국 교수의 AI 카툰 초상"><div><p class="eyebrow">PRINCIPAL INVESTIGATOR</p><h3>김원국 <span>Wonkook Kim</span></h3><p>부산대학교 사회환경시스템공학과<br>정량적 원격탐사 연구실</p><ul><li>서울대학교 토목공학 학사</li><li>Purdue University · Civil Engineering / Geomatics 석사·박사</li><li>University of Maryland · NOAA/NESDIS 연구 경력</li><li>한국해양과학기술원 해양위성센터 선임연구원 경력</li></ul><div class="lab-actions"><a href="mailto:wonkook@pusan.ac.kr">wonkook@pusan.ac.kr</a><a href="https://orcid.org/0000-0002-3237-9794" target="_blank" rel="noopener">ORCID</a></div></div></article>
 ${fs.readFileSync("lab-team.html","utf8")}
 </section>
 <section class="field-section"><img src="lab-activity.jpg" alt="기존 홈페이지에 소개된 연구실 현장조사 활동" loading="lazy"><div><p class="eyebrow">IN THE FIELD</p><h2>현장에서 시작하는 연구</h2><p>갯벌과 연안, 산림과 농경지에서 얻은 현장 관측을 위성·항공·드론 자료와 연결합니다.</p><p class="field-list">갯벌 현장조사 · 울릉도와 독도 · 항공 적조 모니터링<br>농림위성 알고리즘 개발 · 적조 선박조사 · 인도네시아 연안조사</p></div></section>
