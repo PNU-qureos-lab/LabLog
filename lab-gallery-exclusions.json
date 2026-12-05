@@ -89,5 +89,117 @@
     "formerDisplayNumber": 40,
     "reason": "User excluded: subject is not the professor or a lab member",
     "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-04.webp",
+    "sourceFile": "0915F6EE-A3E5-46D9-8396-BC81AED0AA94_72A42506-30DB-430D-B8FA-565E0DFA3B69.jpg",
+    "formerDisplayNumber": 7,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-51.webp",
+    "sourceFile": "IMG_0263.JPG",
+    "formerDisplayNumber": 8,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-52.webp",
+    "sourceFile": "IMG_0327.JPG",
+    "formerDisplayNumber": 10,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-27.webp",
+    "sourceFile": "Tutorials 02.jpg",
+    "formerDisplayNumber": 11,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-53.webp",
+    "sourceFile": "IMG_0380.JPG",
+    "formerDisplayNumber": 12,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-21.webp",
+    "sourceFile": "20260610_083607.jpg",
+    "formerDisplayNumber": 15,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-32.webp",
+    "sourceFile": "KakaoTalk_20260123_194621972_05.jpg",
+    "formerDisplayNumber": 17,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-58.webp",
+    "sourceFile": "KakaoTalk_20260210_105609551_02.jpg",
+    "formerDisplayNumber": 22,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-61.webp",
+    "sourceFile": "IMG_0375.JPG",
+    "formerDisplayNumber": 28,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-22.webp",
+    "sourceFile": "20260610_142953.jpg",
+    "formerDisplayNumber": 29,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-62.webp",
+    "sourceFile": "20210711_085752_HDR.jpg",
+    "formerDisplayNumber": 30,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-65.webp",
+    "sourceFile": "20210711_151446.jpg",
+    "formerDisplayNumber": 36,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-66.webp",
+    "sourceFile": "20210712_105817_HDR.jpg",
+    "formerDisplayNumber": 38,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-17.webp",
+    "sourceFile": "IMG_0280.JPG",
+    "formerDisplayNumber": 47,
+    "formerGallerySize": 50,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
   }
 ]
