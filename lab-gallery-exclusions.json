@@ -401,5 +401,21 @@
     "formerGallerySize": 36,
     "reason": "User retained only specified display numbers",
     "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "2026_1205_lab-original-96.webp",
+    "sourceFile": "20260522_125658.jpg",
+    "formerDisplayNumber": 8,
+    "formerGallerySize": 44,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "2026_1205_lab-original-76.webp",
+    "sourceFile": "20230110_173248.jpg",
+    "formerDisplayNumber": 19,
+    "formerGallerySize": 44,
+    "reason": "User requested removal by display number",
+    "excludedOn": "2026-12-05"
   }
 ]

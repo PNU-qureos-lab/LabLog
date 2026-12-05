@@ -84,25 +84,13 @@
     "sourceHeight": 4000
   },
   {
-    "id": 96,
-    "src": "2026_1205_lab-original-96.webp",
-    "sourceFile": "20260522_125658.jpg",
-    "alt": "Field instruments floating beside a rocky coast",
-    "category": "User-selected downloads",
-    "fit": "contain",
-    "displayNumber": 8,
-    "caption": "Floating Field Instruments",
-    "sourceWidth": 304,
-    "sourceHeight": 228
-  },
-  {
     "id": 97,
     "src": "2026_1205_lab-original-97.webp",
     "sourceFile": "20260617_133415.jpg",
     "alt": "Working with instruments aboard a boat",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 9,
+    "displayNumber": 8,
     "caption": "Onboard Instrument Checks",
     "sourceWidth": 884,
     "sourceHeight": 1178
@@ -114,7 +102,7 @@
     "alt": "Underwater reference targets and radiance measurements",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 10,
+    "displayNumber": 9,
     "caption": "Underwater Optical Measurements",
     "sourceWidth": 876,
     "sourceHeight": 484
@@ -126,7 +114,7 @@
     "alt": "Seaweed samples arranged for measurement",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 11,
+    "displayNumber": 10,
     "caption": "Seaweed Sampling",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -138,7 +126,7 @@
     "alt": "Seaweed samples and hyperspectral reflectance plots",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 12,
+    "displayNumber": 11,
     "caption": "Seaweed Spectral Signatures",
     "sourceWidth": 1364,
     "sourceHeight": 652
@@ -150,7 +138,7 @@
     "alt": "Marine habitats and benthic cover types",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 13,
+    "displayNumber": 12,
     "caption": "Marine Habitat Diversity",
     "sourceWidth": 1342,
     "sourceHeight": 758
@@ -162,7 +150,7 @@
     "alt": "Underwater view of coral and the seafloor",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 14,
+    "displayNumber": 13,
     "caption": "Underwater Coral Habitats",
     "sourceWidth": 884,
     "sourceHeight": 1178
@@ -174,7 +162,7 @@
     "alt": "Mangrove seedlings at a nursery",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 15,
+    "displayNumber": 14,
     "caption": "Mangrove Nursery",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -186,7 +174,7 @@
     "alt": "Comparison of satellite chlorophyll and algal bloom maps",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 16,
+    "displayNumber": 15,
     "caption": "Satellite Algal Bloom Mapping",
     "sourceWidth": 1473,
     "sourceHeight": 732
@@ -198,7 +186,7 @@
     "alt": "GOCI-II chlorophyll map of coastal waters",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 17,
+    "displayNumber": 16,
     "caption": "Coastal Chlorophyll Mapping",
     "sourceWidth": 1250,
     "sourceHeight": 776
@@ -210,21 +198,9 @@
     "alt": "Ocean-color imagery at an exhibition",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 18,
+    "displayNumber": 17,
     "caption": "Ocean Colors on Display",
     "sourceWidth": 884,
-    "sourceHeight": 1178
-  },
-  {
-    "id": 76,
-    "src": "2026_1205_lab-original-76.webp",
-    "sourceFile": "20230110_173248.jpg",
-    "alt": "A moment overlooking the coast",
-    "category": "User-selected downloads",
-    "fit": "contain",
-    "displayNumber": 19,
-    "caption": "A Coastal Moment",
-    "sourceWidth": 1571,
     "sourceHeight": 1178
   },
   {
@@ -234,7 +210,7 @@
     "alt": "Sunset over the sea",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 20,
+    "displayNumber": 18,
     "caption": "Sunset over the Sea",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -246,7 +222,7 @@
     "alt": "A solar halo over the coast",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 21,
+    "displayNumber": 19,
     "caption": "Halo over the Coast",
     "sourceWidth": 731,
     "sourceHeight": 1178
@@ -258,7 +234,7 @@
     "alt": "Moonlight over coastal waters",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 22,
+    "displayNumber": 20,
     "caption": "Moonlit Coastal Waters",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -270,7 +246,7 @@
     "alt": "Sunset over tidal flats",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 23,
+    "displayNumber": 21,
     "caption": "Sunset over Tidal Flats",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -282,7 +258,7 @@
     "alt": "A group selfie on a pier",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 24,
+    "displayNumber": 22,
     "caption": "Together by the Sea",
     "sourceWidth": 884,
     "sourceHeight": 1178
@@ -292,7 +268,7 @@
     "src": "2026_1205_lab-original-1.webp",
     "alt": "PACE satellite view of Korea and surrounding seas",
     "sourceFile": "16x9_korea_PACE_OCI_20240513T041216.png",
-    "displayNumber": 25,
+    "displayNumber": 23,
     "category": "Satellite",
     "caption": "Korea from Space",
     "sourceWidth": 4373,
@@ -304,7 +280,7 @@
     "alt": "PACE satellite observation of the Arabian Sea",
     "sourceFile": "16x9_arabian_PACE_OCI_20240317T083838.png",
     "category": "Satellite",
-    "displayNumber": 26,
+    "displayNumber": 24,
     "caption": "Arabian Sea Colors",
     "sourceWidth": 4428,
     "sourceHeight": 2491
@@ -314,7 +290,7 @@
     "src": "2026_1205_lab-original-10.webp",
     "alt": "PACE satellite view of the California coast",
     "sourceFile": "16x9_california_PACE_OCI_20240401T204628.png",
-    "displayNumber": 27,
+    "displayNumber": 25,
     "category": "Satellite",
     "caption": "California from Space",
     "sourceWidth": 4088,
@@ -325,7 +301,7 @@
     "src": "2026_1205_lab-original-14.webp",
     "alt": "PACE satellite view of the Pacific Northwest",
     "sourceFile": "16x9_pacificNW_PACE_OCI_20240418T205200.png",
-    "displayNumber": 28,
+    "displayNumber": 26,
     "category": "Satellite",
     "caption": "Pacific Northwest from Space",
     "sourceWidth": 5338,
@@ -337,7 +313,7 @@
     "alt": "Tidal channels and sediment patterns at Gomso Bay",
     "sourceFile": "20260204_093226.jpg",
     "category": "Gomso",
-    "displayNumber": 29,
+    "displayNumber": 27,
     "caption": "Gomso Tidal Flats",
     "sourceWidth": 4000,
     "sourceHeight": 3000
@@ -348,7 +324,7 @@
     "alt": "Preparing for a boat-based coastal survey",
     "sourceFile": "20210711_105310.jpg",
     "category": "Coastal-archive",
-    "displayNumber": 30,
+    "displayNumber": 28,
     "caption": "Coastal Survey Preparations",
     "sourceWidth": 4000,
     "sourceHeight": 3000
@@ -359,7 +335,7 @@
     "alt": "A candid moment during a coastal field campaign",
     "sourceFile": "20210712_195107_HDR.jpg",
     "category": "Coastal-archive",
-    "displayNumber": 31,
+    "displayNumber": 29,
     "caption": "Life in the Field",
     "sourceWidth": 3264,
     "sourceHeight": 1836
@@ -369,7 +345,7 @@
     "src": "2026_1205_lab-original-8.webp",
     "alt": "Researchers discussing field measurements in Indonesia",
     "sourceFile": "P1012192.JPG",
-    "displayNumber": 32,
+    "displayNumber": 30,
     "category": "Indonesia",
     "caption": "Fieldwork in Indonesia",
     "sourceWidth": 4608,
@@ -382,7 +358,7 @@
     "alt": "Preparing a drone in a container port",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 33,
+    "displayNumber": 31,
     "caption": "Drone Survey Preparations",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -394,7 +370,7 @@
     "alt": "A visit to a research campus",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 34,
+    "displayNumber": 32,
     "caption": "Research Campus Visit",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -406,7 +382,7 @@
     "alt": "A solar halo surrounded by clouds",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 35,
+    "displayNumber": 33,
     "caption": "Halo in the Sky",
     "sourceWidth": 884,
     "sourceHeight": 1178
@@ -418,7 +394,7 @@
     "alt": "A group selfie during a field visit",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 36,
+    "displayNumber": 34,
     "caption": "Together in the Field",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -430,7 +406,7 @@
     "alt": "A visit to a library",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 37,
+    "displayNumber": 35,
     "caption": "A Library Visit",
     "sourceWidth": 884,
     "sourceHeight": 1178
@@ -442,7 +418,7 @@
     "alt": "Discussing work around a table",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 38,
+    "displayNumber": 36,
     "caption": "Fieldwork Discussions",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -454,7 +430,7 @@
     "alt": "A group gathering indoors",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 39,
+    "displayNumber": 37,
     "caption": "Research Community Gathering",
     "sourceWidth": 4000,
     "sourceHeight": 3000
@@ -466,7 +442,7 @@
     "alt": "An international conference session",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 40,
+    "displayNumber": 38,
     "caption": "Sharing Research",
     "sourceWidth": 1571,
     "sourceHeight": 1178
@@ -478,7 +454,7 @@
     "alt": "A workshop presentation",
     "category": "User-selected downloads",
     "fit": "contain",
-    "displayNumber": 41,
+    "displayNumber": 39,
     "caption": "Workshop Presentation",
     "sourceWidth": 1570,
     "sourceHeight": 1178
@@ -489,7 +465,7 @@
     "alt": "Field measurements at an agricultural research site",
     "sourceFile": "20260610_100428.jpg",
     "category": "Agriculture",
-    "displayNumber": 42,
+    "displayNumber": 40,
     "caption": "Agricultural Field Measurements",
     "sourceWidth": 4000,
     "sourceHeight": 3000
@@ -499,7 +475,7 @@
     "src": "2026_1205_lab-original-7.webp",
     "alt": "Team conducting agricultural field measurements",
     "sourceFile": "20260610_110030.jpg",
-    "displayNumber": 43,
+    "displayNumber": 41,
     "category": "Korean fieldwork",
     "caption": "Fieldwork Together",
     "sourceWidth": 4000,
@@ -511,7 +487,7 @@
     "alt": "Sunset over the water during the Hangzhou visit",
     "sourceFile": "KakaoTalk_20260126_124716403_09.jpg",
     "category": "Hangzhou",
-    "displayNumber": 44,
+    "displayNumber": 42,
     "caption": "Sunset in Hangzhou",
     "sourceWidth": 3000,
     "sourceHeight": 4000
