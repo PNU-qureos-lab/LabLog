@@ -7,9 +7,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 1,
-    "caption": "Coastal Waters from Above",
+    "caption": "Sargassum patches in the East China Sea (2022.04)",
     "sourceWidth": 2094,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Subject/place: user; month: original filename 20220427_142112.jpg",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 72,
@@ -19,9 +21,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 2,
-    "caption": "Coastal Water Measurements",
+    "caption": "Surface-water observations (2022.04)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Month: original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 75,
@@ -31,9 +35,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 3,
-    "caption": "Coastal Optical Measurements",
+    "caption": "Optical measurements at Dokdo (2022.08)",
     "sourceWidth": 884,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Scene: Dokdo rock formations; month: original filename",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 84,
@@ -43,9 +49,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 4,
-    "caption": "Coastal Drone Survey",
+    "caption": "Drone observations at Dokdo (2023.06)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Scene: Dokdo landing area; month: original filename",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 85,
@@ -55,9 +63,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 5,
-    "caption": "Rocky Island Landscapes",
+    "caption": "Dokdo island landscape (2023.06)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "aa1 replaces 20230625_123654.jpg; visible island landscape",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 86,
@@ -67,9 +77,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 6,
-    "caption": "Boats in the Harbor",
+    "caption": "Survey boats in a coastal harbor (2023.07)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Month: original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 95,
@@ -79,9 +91,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 7,
-    "caption": "Tidal Flat Measurements",
+    "caption": "Tidal-flat radiometry at Gomso Bay (2026.02)",
     "sourceWidth": 3000,
-    "sourceHeight": 4000
+    "sourceHeight": 4000,
+    "captionEvidence": "Original EXIF date and Gomso fieldwork folder",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 97,
@@ -91,9 +105,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 8,
-    "caption": "Onboard Instrument Checks",
+    "caption": "Instrument checks aboard a survey boat (2026.06)",
     "sourceWidth": 884,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Month: original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 101,
@@ -103,9 +119,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 9,
-    "caption": "Underwater Optical Measurements",
+    "caption": "Underwater radiometry with reference targets",
     "sourceWidth": 876,
-    "sourceHeight": 484
+    "sourceHeight": 484,
+    "captionEvidence": "Figure labels; observation date and location unconfirmed; screenshot date not used",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 74,
@@ -115,9 +133,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 10,
-    "caption": "Seaweed Sampling",
+    "caption": "Seaweed sampling at Dokdo (2022.08)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Same dated field session as image 75; scene and original filename",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 102,
@@ -127,9 +147,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 11,
-    "caption": "Seaweed Spectral Signatures",
+    "caption": "Hyperspectral reflectance of seaweed samples",
     "sourceWidth": 1364,
-    "sourceHeight": 652
+    "sourceHeight": 652,
+    "captionEvidence": "Figure labels; observation date and location unconfirmed; screenshot date not used",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 103,
@@ -139,9 +161,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 12,
-    "caption": "Marine Habitat Diversity",
+    "caption": "Coral, seagrass and benthic habitat types",
     "sourceWidth": 1342,
-    "sourceHeight": 758
+    "sourceHeight": 758,
+    "captionEvidence": "Figure labels; observation date and location unconfirmed; screenshot date not used",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 92,
@@ -151,9 +175,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 13,
-    "caption": "Underwater Coral Habitats",
+    "caption": "Underwater coral and seafloor observations (2025.10)",
     "sourceWidth": 884,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Month: original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 78,
@@ -163,9 +189,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 14,
-    "caption": "Mangrove Nursery",
+    "caption": "Suwung mangrove nursery, Bali (2023.01)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible G20 Suwung nursery sign; original filename; official Suwung Bali source",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 99,
@@ -175,9 +203,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 15,
-    "caption": "Satellite Algal Bloom Mapping",
+    "caption": "Satellite mapping of Korean coastal algal blooms",
     "sourceWidth": 1473,
-    "sourceHeight": 732
+    "sourceHeight": 732,
+    "captionEvidence": "Visible map and labels; observation date unconfirmed; screenshot date not used",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 100,
@@ -187,9 +217,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 16,
-    "caption": "Coastal Chlorophyll Mapping",
+    "caption": "GOCI-II chlorophyll near Yeosu (2022.09)",
     "sourceWidth": 1250,
-    "sourceHeight": 776
+    "sourceHeight": 776,
+    "captionEvidence": "Visible figure date 2022.09.09 and Yeosu map label",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 79,
@@ -199,9 +231,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 17,
-    "caption": "Ocean Colors on Display",
+    "caption": "Ocean-color imagery exhibition (2023.05)",
     "sourceWidth": 884,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible exhibition; original filename; exact venue unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 77,
@@ -211,9 +245,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 18,
-    "caption": "Sunset over the Sea",
+    "caption": "Sunset over a tropical coast (2023.01)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 82,
@@ -223,9 +259,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 19,
-    "caption": "Halo over the Coast",
+    "caption": "Solar halo above the coast (2023.06)",
     "sourceWidth": 731,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 83,
@@ -235,9 +273,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 20,
-    "caption": "Moonlit Coastal Waters",
+    "caption": "Moonlight over coastal waters (2023.06)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 88,
@@ -247,9 +287,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 21,
-    "caption": "Sunset over Tidal Flats",
+    "caption": "Sunset over tidal flats (2024.07)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 90,
@@ -259,9 +301,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 22,
-    "caption": "Together by the Sea",
+    "caption": "Field team on a coastal pier (2025.10)",
     "sourceWidth": 884,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 1,
@@ -270,9 +314,11 @@
     "sourceFile": "16x9_korea_PACE_OCI_20240513T041216.png",
     "displayNumber": 23,
     "category": "Satellite",
-    "caption": "Korea from Space",
+    "caption": "PACE ocean color around Korea (2024.05)",
     "sourceWidth": 4373,
-    "sourceHeight": 2461
+    "sourceHeight": 2461,
+    "captionEvidence": "PACE source filename: korea and 20240513",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 44,
@@ -281,9 +327,11 @@
     "sourceFile": "16x9_arabian_PACE_OCI_20240317T083838.png",
     "category": "Satellite",
     "displayNumber": 24,
-    "caption": "Arabian Sea Colors",
+    "caption": "PACE ocean color in the Arabian Sea (2024.03)",
     "sourceWidth": 4428,
-    "sourceHeight": 2491
+    "sourceHeight": 2491,
+    "captionEvidence": "PACE source filename: arabian and 20240317",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 10,
@@ -292,9 +340,11 @@
     "sourceFile": "16x9_california_PACE_OCI_20240401T204628.png",
     "displayNumber": 25,
     "category": "Satellite",
-    "caption": "California from Space",
+    "caption": "PACE view of the California coast (2024.04)",
     "sourceWidth": 4088,
-    "sourceHeight": 2300
+    "sourceHeight": 2300,
+    "captionEvidence": "PACE source filename: california and 20240401",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 14,
@@ -303,9 +353,11 @@
     "sourceFile": "16x9_pacificNW_PACE_OCI_20240418T205200.png",
     "displayNumber": 26,
     "category": "Satellite",
-    "caption": "Pacific Northwest from Space",
+    "caption": "PACE view of the Pacific Northwest (2024.04)",
     "sourceWidth": 5338,
-    "sourceHeight": 3004
+    "sourceHeight": 3004,
+    "captionEvidence": "PACE source filename: pacificNW and 20240418",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 23,
@@ -314,9 +366,11 @@
     "sourceFile": "20260204_093226.jpg",
     "category": "Gomso",
     "displayNumber": 27,
-    "caption": "Gomso Tidal Flats",
+    "caption": "Tidal channels at Gomso Bay (2026.02)",
     "sourceWidth": 4000,
-    "sourceHeight": 3000
+    "sourceHeight": 3000,
+    "captionEvidence": "Original EXIF date and Gomso fieldwork folder",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 64,
@@ -325,9 +379,11 @@
     "sourceFile": "20210711_105310.jpg",
     "category": "Coastal-archive",
     "displayNumber": 28,
-    "caption": "Coastal Survey Preparations",
+    "caption": "Coastal survey preparations, Ulleungdo (2021.07)",
     "sourceWidth": 4000,
-    "sourceHeight": 3000
+    "sourceHeight": 3000,
+    "captionEvidence": "Original EXIF date/GPS: Ulleungdo Island",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 68,
@@ -336,9 +392,11 @@
     "sourceFile": "20210712_195107_HDR.jpg",
     "category": "Coastal-archive",
     "displayNumber": 29,
-    "caption": "Life in the Field",
+    "caption": "Field team on Ulleungdo (2021.07)",
     "sourceWidth": 3264,
-    "sourceHeight": 1836
+    "sourceHeight": 1836,
+    "captionEvidence": "Original EXIF date/GPS: Ulleungdo Island",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 8,
@@ -347,9 +405,11 @@
     "sourceFile": "P1012192.JPG",
     "displayNumber": 30,
     "category": "Indonesia",
-    "caption": "Fieldwork in Indonesia",
+    "caption": "Coastal survey training in Indonesia (2026.06)",
     "sourceWidth": 4608,
-    "sourceHeight": 2592
+    "sourceHeight": 2592,
+    "captionEvidence": "Source folder 20260622_Day 1 training survey PNU under Indonesia fieldwork",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 73,
@@ -359,9 +419,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 31,
-    "caption": "Drone Survey Preparations",
+    "caption": "Drone survey at a container port (2022.05)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact port unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 80,
@@ -371,9 +433,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 32,
-    "caption": "Research Campus Visit",
+    "caption": "Visit to an ESA campus (2023.05)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible ESA sign; aa2 replaces 20230511_091240.jpg; specific campus unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 81,
@@ -383,9 +447,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 33,
-    "caption": "Halo in the Sky",
+    "caption": "Solar halo during fieldwork (2023.06)",
     "sourceWidth": 884,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 87,
@@ -395,9 +461,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 34,
-    "caption": "Together in the Field",
+    "caption": "Field team gathering (2024.07)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 89,
@@ -407,9 +475,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 35,
-    "caption": "A Library Visit",
+    "caption": "Library visit during a research trip (2025.07)",
     "sourceWidth": 884,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact library unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 91,
@@ -419,9 +489,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 36,
-    "caption": "Fieldwork Discussions",
+    "caption": "Fieldwork discussion with the team (2025.10)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible scene and original filename; exact location unconfirmed",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 93,
@@ -431,9 +503,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 37,
-    "caption": "Research Community Gathering",
+    "caption": "AWOC research gathering (2025.11)",
     "sourceWidth": 4000,
-    "sourceHeight": 3000
+    "sourceHeight": 3000,
+    "captionEvidence": "Original EXIF date and 2025_1117_AWOC source folder",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 94,
@@ -443,9 +517,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 38,
-    "caption": "Sharing Research",
+    "caption": "IOCS meeting in Darmstadt, Germany (2025.12)",
     "sourceWidth": 1571,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible conference screen names IOCS, Darmstadt, Germany and 1-4 December 2025",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 98,
@@ -455,9 +531,11 @@
     "category": "User-selected downloads",
     "fit": "contain",
     "displayNumber": 39,
-    "caption": "Workshop Presentation",
+    "caption": "GOCI-II coastal monitoring workshop (2026.10)",
     "sourceWidth": 1570,
-    "sourceHeight": 1178
+    "sourceHeight": 1178,
+    "captionEvidence": "Visible workshop title and original filename; Indonesia ODA meeting folder",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 48,
@@ -466,9 +544,11 @@
     "sourceFile": "20260610_100428.jpg",
     "category": "Agriculture",
     "displayNumber": 40,
-    "caption": "Agricultural Field Measurements",
+    "caption": "Agricultural field radiometry in Korea (2026.06)",
     "sourceWidth": 4000,
-    "sourceHeight": 3000
+    "sourceHeight": 3000,
+    "captionEvidence": "Original EXIF date; agricultural institute fieldwork folder; GPS in Korea",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 7,
@@ -477,9 +557,11 @@
     "sourceFile": "20260610_110030.jpg",
     "displayNumber": 41,
     "category": "Korean fieldwork",
-    "caption": "Fieldwork Together",
+    "caption": "Agricultural field measurements in Korea (2026.06)",
     "sourceWidth": 4000,
-    "sourceHeight": 3000
+    "sourceHeight": 3000,
+    "captionEvidence": "Original EXIF date; agricultural institute fieldwork folder; GPS in Korea",
+    "captionReviewedOn": "2026-12-06"
   },
   {
     "id": 36,
@@ -488,8 +570,10 @@
     "sourceFile": "KakaoTalk_20260126_124716403_09.jpg",
     "category": "Hangzhou",
     "displayNumber": 42,
-    "caption": "Sunset in Hangzhou",
+    "caption": "Sunset over West Lake, Hangzhou (2026.01)",
     "sourceWidth": 3000,
-    "sourceHeight": 4000
+    "sourceHeight": 4000,
+    "captionEvidence": "Original EXIF date/GPS and Hangzhou meeting folder",
+    "captionReviewedOn": "2026-12-06"
   }
 ]

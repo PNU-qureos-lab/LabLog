@@ -2,12 +2,12 @@ const fs=require('node:fs');
 const nav='<nav class="lab-nav" aria-label="주 메뉴"><a class="lab-word" href="lab.html">QureosLab<span> / PNU</span></a><div class="nav-links"><a href="lab.html#research">Research</a><a href="lab-papers.html">Papers</a><a href="lab-service.html">Service</a><a href="lab.html#people">People</a></div><div class="language-switch" role="navigation" aria-label="Language"><a href="lab.html" lang="ko" hreflang="ko" aria-current="page">Kor</a><span aria-hidden="true">/</span><a href="lab-en.html" lang="en" hreflang="en">Eng</a></div></nav>';
 for(const name of ['papers','service']){
  let s=fs.readFileSync(name+'.html','utf8');
- s=s.replace(/<nav class="nav"[\s\S]*?<\/nav>/,nav).replace('</head>','<link rel="stylesheet" href="lab.css?v=20261205-captions"></head>');
+ s=s.replace(/<nav class="nav"[\s\S]*?<\/nav>/,nav).replace('</head>','<link rel="stylesheet" href="lab.css?v=20261206-location-captions"></head>');
  s=s.replaceAll('href="papers.html"','href="lab-papers.html"').replaceAll('href="service.html"','href="lab-service.html"').replaceAll('href="index.html"','href="lab.html"');
  s=s.replace(/<footer>[\s\S]*?<\/footer>/,'<footer class="lab-footer"><strong>QureosLab</strong><span>부산대학교 · 정량적 원격탐사 연구실</span><a href="lab.html">연구실 홈</a></footer>');
  fs.writeFileSync('lab-'+name+'.html',s);
 }
-const html='<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QureosLab | 부산대학교 정량적 원격탐사 연구실</title><meta name="description" content="위성, 항공기, 드론으로 지구를 관측하고 정량적으로 이해하는 부산대학교 정량적 원격탐사 연구실. 연구, 논문, 학술활동과 구성원을 만나보세요."><link rel="stylesheet" href="lab.css?v=20261205-captions"></head><body class="lab-home"><a class="skip" href="#main">본문으로 이동</a><div class="lab-shell">'+nav+`
+const html='<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QureosLab | 부산대학교 정량적 원격탐사 연구실</title><meta name="description" content="위성, 항공기, 드론으로 지구를 관측하고 정량적으로 이해하는 부산대학교 정량적 원격탐사 연구실. 연구, 논문, 학술활동과 구성원을 만나보세요."><link rel="stylesheet" href="lab.css?v=20261206-location-captions"></head><body class="lab-home"><a class="skip" href="#main">본문으로 이동</a><div class="lab-shell">'+nav+`
 <main id="main">
 <header class="lab-hero">
  <div class="hero-copy"><p class="eyebrow">PUSAN NATIONAL UNIVERSITY</p><h1>지구를 관측하고,<br><mark>정량적으로 이해합니다.</mark></h1><p class="lab-en">Lab for Quantitative Remote Sensing</p><p class="lab-intro">위성·항공기·드론에서 얻은 관측 자료로<br>지표와 바다의 물리·화학·생물학적 변수를 연구합니다.</p><div class="lab-actions"><a class="lab-button yellow" href="#research">연구 분야 살펴보기</a><a class="lab-button" href="lab-papers.html">Papers</a></div></div>
