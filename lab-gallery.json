@@ -16,92 +16,20 @@
     "displayNumber": 2
   },
   {
-    "id": 31,
-    "src": "lab-field-31.webp",
-    "alt": "Research presentation at COSPAR",
-    "sourceFile": "KakaoTalk_20260812_002822842.jpg",
-    "category": "COSPAR",
-    "displayNumber": 3
-  },
-  {
-    "id": 49,
-    "src": "lab-field-49.webp",
-    "alt": "Researchers discussing an agricultural field measurement",
-    "sourceFile": "20260610_143048.jpg",
-    "category": "Agriculture",
-    "displayNumber": 4
-  },
-  {
-    "id": 3,
-    "src": "lab-field-03.webp",
-    "alt": "Optical measurements beneath the cliffs of Dokdo",
-    "sourceFile": "IMG_0136.JPG",
-    "displayNumber": 5,
-    "category": "Korean fieldwork"
-  },
-  {
-    "id": 50,
-    "src": "lab-field-50.webp",
-    "alt": "Depth measurements beside the cliffs of Dokdo",
-    "sourceFile": "IMG_0247.JPG",
-    "category": "4.수심관측",
-    "displayNumber": 6
-  },
-  {
     "id": 23,
     "src": "lab-field-23.webp",
     "alt": "Tidal channels and sediment patterns at Gomso Bay",
     "sourceFile": "20260204_093226.jpg",
     "category": "Gomso",
-    "displayNumber": 7
-  },
-  {
-    "id": 6,
-    "src": "lab-field-06.webp",
-    "alt": "Ocean-color patterns observed by the PACE satellite",
-    "sourceFile": "16x9_1stlight3Panels_PACE_OCI_20240309T115927.png",
-    "displayNumber": 8,
-    "category": "Satellite"
-  },
-  {
-    "id": 54,
-    "src": "lab-field-54.webp",
-    "alt": "Operating optical instruments on Dokdo",
-    "sourceFile": "IMG_0184.JPG",
-    "category": "3.광학관측",
-    "displayNumber": 9
-  },
-  {
-    "id": 55,
-    "src": "lab-field-55.webp",
-    "alt": "Preparing a calibration area on the quay",
-    "sourceFile": "IMG_0302.JPG",
-    "category": "3.광학관측",
-    "displayNumber": 10
-  },
-  {
-    "id": 56,
-    "src": "lab-field-56.webp",
-    "alt": "Underwater survey near Dokdo",
-    "sourceFile": "IMG_0155.JPG",
-    "category": "2.수중관측",
-    "displayNumber": 11
+    "displayNumber": 3
   },
   {
     "id": 7,
     "src": "lab-field-07.webp",
     "alt": "Team conducting agricultural field measurements",
     "sourceFile": "20260610_110030.jpg",
-    "displayNumber": 12,
+    "displayNumber": 4,
     "category": "Korean fieldwork"
-  },
-  {
-    "id": 57,
-    "src": "lab-field-57.webp",
-    "alt": "Preparing underwater observation equipment",
-    "sourceFile": "IMG_0318.JPG",
-    "category": "2.수중관측",
-    "displayNumber": 13
   },
   {
     "id": 44,
@@ -109,39 +37,15 @@
     "alt": "PACE satellite observation of the Arabian Sea",
     "sourceFile": "16x9_arabian_PACE_OCI_20240317T083838.png",
     "category": "Satellite",
-    "displayNumber": 14
+    "displayNumber": 5
   },
   {
     "id": 8,
     "src": "lab-field-08.webp",
     "alt": "Researchers discussing field measurements in Indonesia",
     "sourceFile": "P1012192.JPG",
-    "displayNumber": 15,
+    "displayNumber": 6,
     "category": "Indonesia"
-  },
-  {
-    "id": 59,
-    "src": "lab-field-59.webp",
-    "alt": "Operating a drone during the Dokdo survey",
-    "sourceFile": "IMG_0160.JPG",
-    "category": "1.드론관측",
-    "displayNumber": 16
-  },
-  {
-    "id": 9,
-    "src": "lab-field-09.webp",
-    "alt": "Survey equipment on the water near Dokdo",
-    "sourceFile": "IMG_0169.JPG",
-    "displayNumber": 17,
-    "category": "Korean fieldwork"
-  },
-  {
-    "id": 60,
-    "src": "lab-field-60.webp",
-    "alt": "Preparing a laptop and instruments on a survey boat",
-    "sourceFile": "IMG_0279.JPG",
-    "category": "1.드론관측",
-    "displayNumber": 18
   },
   {
     "id": 36,
@@ -149,31 +53,15 @@
     "alt": "Sunset over the water during the Hangzhou visit",
     "sourceFile": "KakaoTalk_20260126_124716403_09.jpg",
     "category": "Hangzhou",
-    "displayNumber": 19
+    "displayNumber": 7
   },
   {
     "id": 10,
     "src": "lab-field-10.webp",
     "alt": "PACE satellite view of the California coast",
     "sourceFile": "16x9_california_PACE_OCI_20240401T204628.png",
-    "displayNumber": 20,
+    "displayNumber": 8,
     "category": "Satellite"
-  },
-  {
-    "id": 63,
-    "src": "lab-field-63.webp",
-    "alt": "Preparing underwater instruments at a coastal field site",
-    "sourceFile": "20210711_104515_HDR.jpg",
-    "category": "Coastal-archive",
-    "displayNumber": 21
-  },
-  {
-    "id": 46,
-    "src": "lab-field-46.webp",
-    "alt": "Ocean-color structures observed from space",
-    "sourceFile": "16x9_northsea_PACE_OCI_20240322T114404.png",
-    "category": "Satellite",
-    "displayNumber": 22
   },
   {
     "id": 64,
@@ -181,47 +69,7 @@
     "alt": "Preparing for a boat-based coastal survey",
     "sourceFile": "20210711_105310.jpg",
     "category": "Coastal-archive",
-    "displayNumber": 23
-  },
-  {
-    "id": 24,
-    "src": "lab-field-24.webp",
-    "alt": "Researcher crossing the tidal flats during fieldwork",
-    "sourceFile": "20260205_105851.jpg",
-    "category": "Gomso",
-    "displayNumber": 24
-  },
-  {
-    "id": 13,
-    "src": "lab-field-13.webp",
-    "alt": "Small survey boat off Dokdo",
-    "sourceFile": "IMG_0225.JPG",
-    "displayNumber": 25,
-    "category": "Korean fieldwork"
-  },
-  {
-    "id": 43,
-    "src": "lab-field-43.webp",
-    "alt": "Laboratory measurements of a water sample",
-    "sourceFile": "20250623_113745.jpg",
-    "category": "Experiments",
-    "displayNumber": 26
-  },
-  {
-    "id": 67,
-    "src": "lab-field-67.webp",
-    "alt": "Collecting water samples during a coastal survey",
-    "sourceFile": "20210712_120821.jpg",
-    "category": "Coastal-archive",
-    "displayNumber": 27
-  },
-  {
-    "id": 30,
-    "src": "lab-field-30.webp",
-    "alt": "At the COSPAR conference venue",
-    "sourceFile": "KakaoTalk_20260812_002821362.jpg",
-    "category": "COSPAR",
-    "displayNumber": 28
+    "displayNumber": 9
   },
   {
     "id": 68,
@@ -229,62 +77,311 @@
     "alt": "A candid moment during a coastal field campaign",
     "sourceFile": "20210712_195107_HDR.jpg",
     "category": "Coastal-archive",
-    "displayNumber": 29
+    "displayNumber": 10
   },
   {
     "id": 14,
     "src": "lab-field-14.webp",
     "alt": "PACE satellite view of the Pacific Northwest",
     "sourceFile": "16x9_pacificNW_PACE_OCI_20240418T205200.png",
-    "displayNumber": 30,
+    "displayNumber": 11,
     "category": "Satellite"
   },
   {
-    "id": 69,
-    "src": "lab-field-69.webp",
-    "alt": "Underwater observations along the coast",
-    "sourceFile": "20210713_173904_HDR.jpg",
-    "category": "Coastal-archive",
+    "id": 71,
+    "src": "2026_1205_lab-field-71.webp",
+    "sourceFile": "20220427_142112.jpg",
+    "alt": "Aerial view of coastal waters",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 12
+  },
+  {
+    "id": 72,
+    "src": "2026_1205_lab-field-72.webp",
+    "sourceFile": "20220427_143601.jpg",
+    "alt": "Floating instruments in coastal waters",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 13
+  },
+  {
+    "id": 73,
+    "src": "2026_1205_lab-field-73.webp",
+    "sourceFile": "20220511_091944.jpg",
+    "alt": "Preparing a drone in a container port",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 14
+  },
+  {
+    "id": 74,
+    "src": "2026_1205_lab-field-74.webp",
+    "sourceFile": "20220819_095131.jpg",
+    "alt": "Seaweed samples arranged for measurement",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 15
+  },
+  {
+    "id": 75,
+    "src": "2026_1205_lab-field-75.webp",
+    "sourceFile": "20220819_095726_HDR.jpg",
+    "alt": "Optical instruments beside coastal rock formations",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 16
+  },
+  {
+    "id": 76,
+    "src": "2026_1205_lab-field-76.webp",
+    "sourceFile": "20230110_173248.jpg",
+    "alt": "A moment overlooking the coast",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 17
+  },
+  {
+    "id": 77,
+    "src": "2026_1205_lab-field-77.webp",
+    "sourceFile": "20230110_184508_HDR.jpg",
+    "alt": "Sunset over the sea",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 18
+  },
+  {
+    "id": 78,
+    "src": "2026_1205_lab-field-78.webp",
+    "sourceFile": "20230111_102054_HDR.jpg",
+    "alt": "Mangrove seedlings at a nursery",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 19
+  },
+  {
+    "id": 79,
+    "src": "2026_1205_lab-field-79.webp",
+    "sourceFile": "20230510_085920.jpg",
+    "alt": "Ocean-color imagery at an exhibition",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 20
+  },
+  {
+    "id": 80,
+    "src": "2026_1205_lab-field-80.webp",
+    "sourceFile": "20230511_091240.jpg",
+    "alt": "A visit to a research campus",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 21
+  },
+  {
+    "id": 81,
+    "src": "2026_1205_lab-field-81.webp",
+    "sourceFile": "20230624_112101.jpg",
+    "alt": "A solar halo surrounded by clouds",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 22
+  },
+  {
+    "id": 82,
+    "src": "2026_1205_lab-field-82.webp",
+    "sourceFile": "20230624_112541.jpg",
+    "alt": "A solar halo over the coast",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 23
+  },
+  {
+    "id": 83,
+    "src": "2026_1205_lab-field-83.webp",
+    "sourceFile": "20230624_220231.jpg",
+    "alt": "Moonlight over coastal waters",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 24
+  },
+  {
+    "id": 84,
+    "src": "2026_1205_lab-field-84.webp",
+    "sourceFile": "20230625_101142.jpg",
+    "alt": "Operating a drone above a coastal landing area",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 25
+  },
+  {
+    "id": 85,
+    "src": "2026_1205_lab-field-85.webp",
+    "sourceFile": "20230625_123654.jpg",
+    "alt": "Rocky islands surrounded by blue water",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 26
+  },
+  {
+    "id": 86,
+    "src": "2026_1205_lab-field-86.webp",
+    "sourceFile": "20230704_161938.jpg",
+    "alt": "Boats in a coastal harbor",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 27
+  },
+  {
+    "id": 87,
+    "src": "2026_1205_lab-field-87.webp",
+    "sourceFile": "20240705_125302.jpg",
+    "alt": "A group selfie during a field visit",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 28
+  },
+  {
+    "id": 88,
+    "src": "2026_1205_lab-field-88.webp",
+    "sourceFile": "20240706_194725.jpg",
+    "alt": "Sunset over tidal flats",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 29
+  },
+  {
+    "id": 89,
+    "src": "2026_1205_lab-field-89.webp",
+    "sourceFile": "20250715_133253.jpg",
+    "alt": "A visit to a library",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 30
+  },
+  {
+    "id": 90,
+    "src": "2026_1205_lab-field-90.webp",
+    "sourceFile": "20251026_124024.jpg",
+    "alt": "A group selfie on a pier",
+    "category": "User-selected downloads",
+    "fit": "contain",
     "displayNumber": 31
   },
   {
-    "id": 25,
-    "src": "lab-field-25.webp",
-    "alt": "Optical measurement equipment on a tidal flat",
-    "sourceFile": "20260205_114014.jpg",
-    "category": "Gomso",
+    "id": 91,
+    "src": "2026_1205_lab-field-91.webp",
+    "sourceFile": "20251026_190108.jpg",
+    "alt": "Discussing work around a table",
+    "category": "User-selected downloads",
+    "fit": "contain",
     "displayNumber": 32
   },
   {
-    "id": 70,
-    "src": "lab-field-70.webp",
-    "alt": "Conference attendance documented in the IGARSS 2025 project report",
-    "sourceFile": "학회참석사진_1.jpg",
-    "category": "IGARSS",
+    "id": 92,
+    "src": "2026_1205_lab-field-92.webp",
+    "sourceFile": "20251029_093811.jpg",
+    "alt": "Underwater view of coral and the seafloor",
+    "category": "User-selected downloads",
+    "fit": "contain",
     "displayNumber": 33
   },
   {
-    "id": 45,
-    "src": "lab-field-45.webp",
-    "alt": "PACE satellite view of Italy and the Mediterranean",
-    "sourceFile": "16x9_europe_PACE_OCI_20240414T115838.png",
-    "category": "Satellite",
+    "id": 93,
+    "src": "2026_1205_lab-field-93.webp",
+    "sourceFile": "20251118_203346.jpg",
+    "alt": "A group gathering indoors",
+    "category": "User-selected downloads",
+    "fit": "contain",
     "displayNumber": 34
   },
   {
-    "id": 40,
-    "src": "lab-field-40.webp",
-    "alt": "Laboratory optical measurement instruments",
-    "sourceFile": "20250225_151833.jpg",
-    "category": "Experiments",
+    "id": 94,
+    "src": "2026_1205_lab-field-94.webp",
+    "sourceFile": "20251201_090121.jpg",
+    "alt": "An international conference session",
+    "category": "User-selected downloads",
+    "fit": "contain",
     "displayNumber": 35
   },
   {
-    "id": 47,
-    "src": "lab-field-47.webp",
-    "alt": "Swirling patterns in ocean-color satellite imagery",
-    "sourceFile": "16x9_zoomed_northAtl_PACE_OCI_20240602T141531.png",
-    "category": "Satellite",
+    "id": 95,
+    "src": "2026_1205_lab-field-95.webp",
+    "sourceFile": "20260205_114015.jpg",
+    "alt": "Optical measurement instruments on a tidal flat",
+    "category": "User-selected downloads",
+    "fit": "contain",
     "displayNumber": 36
+  },
+  {
+    "id": 96,
+    "src": "2026_1205_lab-field-96.webp",
+    "sourceFile": "20260522_125658.jpg",
+    "alt": "Field instruments floating beside a rocky coast",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 37
+  },
+  {
+    "id": 97,
+    "src": "2026_1205_lab-field-97.webp",
+    "sourceFile": "20260617_133415.jpg",
+    "alt": "Working with instruments aboard a boat",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 38
+  },
+  {
+    "id": 98,
+    "src": "2026_1205_lab-field-98.webp",
+    "sourceFile": "20261026_130949.jpg",
+    "alt": "A workshop presentation",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 39
+  },
+  {
+    "id": 99,
+    "src": "2026_1205_lab-field-99.webp",
+    "sourceFile": "스크린샷 2025-12-14 231541.png",
+    "alt": "Comparison of satellite chlorophyll and algal bloom maps",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 40
+  },
+  {
+    "id": 100,
+    "src": "2026_1205_lab-field-100.webp",
+    "sourceFile": "스크린샷 2026-12-05 175909.png",
+    "alt": "GOCI-II chlorophyll map of coastal waters",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 41
+  },
+  {
+    "id": 101,
+    "src": "2026_1205_lab-field-101.webp",
+    "sourceFile": "스크린샷 2026-12-05 175957.png",
+    "alt": "Underwater reference targets and radiance measurements",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 42
+  },
+  {
+    "id": 102,
+    "src": "2026_1205_lab-field-102.webp",
+    "sourceFile": "스크린샷 2026-12-05 180029.png",
+    "alt": "Seaweed samples and hyperspectral reflectance plots",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 43
+  },
+  {
+    "id": 103,
+    "src": "2026_1205_lab-field-103.webp",
+    "sourceFile": "스크린샷 2026-12-05 180103.png",
+    "alt": "Marine habitats and benthic cover types",
+    "category": "User-selected downloads",
+    "fit": "contain",
+    "displayNumber": 44
   }
 ]

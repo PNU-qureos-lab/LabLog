@@ -201,5 +201,205 @@
     "formerGallerySize": 50,
     "reason": "User requested removal by display number",
     "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-31.webp",
+    "sourceFile": "KakaoTalk_20260812_002822842.jpg",
+    "formerDisplayNumber": 3,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-49.webp",
+    "sourceFile": "20260610_143048.jpg",
+    "formerDisplayNumber": 4,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-03.webp",
+    "sourceFile": "IMG_0136.JPG",
+    "formerDisplayNumber": 5,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-50.webp",
+    "sourceFile": "IMG_0247.JPG",
+    "formerDisplayNumber": 6,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-06.webp",
+    "sourceFile": "16x9_1stlight3Panels_PACE_OCI_20240309T115927.png",
+    "formerDisplayNumber": 8,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-54.webp",
+    "sourceFile": "IMG_0184.JPG",
+    "formerDisplayNumber": 9,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-55.webp",
+    "sourceFile": "IMG_0302.JPG",
+    "formerDisplayNumber": 10,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-56.webp",
+    "sourceFile": "IMG_0155.JPG",
+    "formerDisplayNumber": 11,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-57.webp",
+    "sourceFile": "IMG_0318.JPG",
+    "formerDisplayNumber": 13,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-59.webp",
+    "sourceFile": "IMG_0160.JPG",
+    "formerDisplayNumber": 16,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-09.webp",
+    "sourceFile": "IMG_0169.JPG",
+    "formerDisplayNumber": 17,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-60.webp",
+    "sourceFile": "IMG_0279.JPG",
+    "formerDisplayNumber": 18,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-63.webp",
+    "sourceFile": "20210711_104515_HDR.jpg",
+    "formerDisplayNumber": 21,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-46.webp",
+    "sourceFile": "16x9_northsea_PACE_OCI_20240322T114404.png",
+    "formerDisplayNumber": 22,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-24.webp",
+    "sourceFile": "20260205_105851.jpg",
+    "formerDisplayNumber": 24,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-13.webp",
+    "sourceFile": "IMG_0225.JPG",
+    "formerDisplayNumber": 25,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-43.webp",
+    "sourceFile": "20250623_113745.jpg",
+    "formerDisplayNumber": 26,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-67.webp",
+    "sourceFile": "20210712_120821.jpg",
+    "formerDisplayNumber": 27,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-30.webp",
+    "sourceFile": "KakaoTalk_20260812_002821362.jpg",
+    "formerDisplayNumber": 28,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-69.webp",
+    "sourceFile": "20210713_173904_HDR.jpg",
+    "formerDisplayNumber": 31,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-25.webp",
+    "sourceFile": "20260205_114014.jpg",
+    "formerDisplayNumber": 32,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-70.webp",
+    "sourceFile": "학회참석사진_1.jpg",
+    "formerDisplayNumber": 33,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-45.webp",
+    "sourceFile": "16x9_europe_PACE_OCI_20240414T115838.png",
+    "formerDisplayNumber": 34,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-40.webp",
+    "sourceFile": "20250225_151833.jpg",
+    "formerDisplayNumber": 35,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
+  },
+  {
+    "src": "lab-field-47.webp",
+    "sourceFile": "16x9_zoomed_northAtl_PACE_OCI_20240602T141531.png",
+    "formerDisplayNumber": 36,
+    "formerGallerySize": 36,
+    "reason": "User retained only specified display numbers",
+    "excludedOn": "2026-12-05"
   }
 ]
