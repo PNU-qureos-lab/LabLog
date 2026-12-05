@@ -24,7 +24,7 @@ assert not any(x.exists() for x in targets)
 added=[]
 for i,(src,target) in enumerate(zip(sources,targets)):
     with Image.open(src) as raw:
-        im=ImageOps.exif_transpose(raw).convert('RGB');im.thumbnail((1600,1600),Image.Resampling.LANCZOS);im.save(target,'WEBP',quality=86,method=6)
+        im=ImageOps.exif_transpose(raw).convert('RGB');im.save(target,'WEBP',lossless=True,method=3)
     added.append(dict(id=start+i,src=target.name,sourceFile=src.name,alt='Research and fieldwork photo',category='User-selected downloads',fit='contain'))
 removed=[x.copy() for x in photos if x['displayNumber'] not in keep]
 result=[x for x in photos if x['displayNumber'] in keep]+added
