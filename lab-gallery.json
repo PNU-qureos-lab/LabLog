@@ -3,120 +3,320 @@
     "id": 1,
     "src": "lab-field-01.webp",
     "alt": "PACE satellite view of Korea and surrounding seas",
-    "sourceFile": "16x9_korea_PACE_OCI_20240513T041216.png"
+    "sourceFile": "16x9_korea_PACE_OCI_20240513T041216.png",
+    "displayNumber": 1,
+    "category": "Satellite"
   },
   {
-    "id": 2,
-    "src": "lab-field-02.webp",
-    "alt": "Research team during a joint field survey in Indonesia",
-    "sourceFile": "IMG_1139.JPG"
+    "id": 31,
+    "src": "lab-field-31.webp",
+    "alt": "Research presentation at COSPAR",
+    "sourceFile": "KakaoTalk_20260812_002822842.jpg",
+    "category": "COSPAR",
+    "displayNumber": 2
   },
   {
     "id": 3,
     "src": "lab-field-03.webp",
     "alt": "Optical measurements beneath the cliffs of Dokdo",
-    "sourceFile": "IMG_0136.JPG"
+    "sourceFile": "IMG_0136.JPG",
+    "displayNumber": 3,
+    "category": "Korean fieldwork"
+  },
+  {
+    "id": 41,
+    "src": "lab-field-41.webp",
+    "alt": "Algal cultures prepared for laboratory experiments",
+    "sourceFile": "20250327_105012.jpg",
+    "category": "Experiments",
+    "displayNumber": 4
   },
   {
     "id": 4,
     "src": "lab-field-04.webp",
     "alt": "Researchers reviewing instruments aboard a survey boat",
-    "sourceFile": "0915F6EE-A3E5-46D9-8396-BC81AED0AA94_72A42506-30DB-430D-B8FA-565E0DFA3B69.jpg"
+    "sourceFile": "0915F6EE-A3E5-46D9-8396-BC81AED0AA94_72A42506-30DB-430D-B8FA-565E0DFA3B69.jpg",
+    "displayNumber": 5,
+    "category": "Indonesia"
   },
   {
-    "id": 5,
-    "src": "lab-field-05.webp",
-    "alt": "Coastal landscape during fieldwork in Indonesia",
-    "sourceFile": "IMG_1111.JPG"
+    "id": 23,
+    "src": "lab-field-23.webp",
+    "alt": "Tidal channels and sediment patterns at Gomso Bay",
+    "sourceFile": "20260204_093226.jpg",
+    "category": "Gomso",
+    "displayNumber": 6
+  },
+  {
+    "id": 27,
+    "src": "lab-field-27.webp",
+    "alt": "Participants listening during an AWOC workshop",
+    "sourceFile": "Tutorials 02.jpg",
+    "category": "AWOC",
+    "displayNumber": 7
   },
   {
     "id": 6,
     "src": "lab-field-06.webp",
     "alt": "Ocean-color patterns observed by the PACE satellite",
-    "sourceFile": "16x9_1stlight3Panels_PACE_OCI_20240309T115927.png"
+    "sourceFile": "16x9_1stlight3Panels_PACE_OCI_20240309T115927.png",
+    "displayNumber": 8,
+    "category": "Satellite"
+  },
+  {
+    "id": 21,
+    "src": "lab-field-21.webp",
+    "alt": "Field radiometry equipment at an agricultural research site",
+    "sourceFile": "20260610_083607.jpg",
+    "category": "Agriculture",
+    "displayNumber": 9
+  },
+  {
+    "id": 32,
+    "src": "lab-field-32.webp",
+    "alt": "Scientific presentation during a research visit to Hangzhou",
+    "sourceFile": "KakaoTalk_20260123_194621972_05.jpg",
+    "category": "Hangzhou",
+    "displayNumber": 10
   },
   {
     "id": 7,
     "src": "lab-field-07.webp",
     "alt": "Team conducting agricultural field measurements",
-    "sourceFile": "20260610_110030.jpg"
+    "sourceFile": "20260610_110030.jpg",
+    "displayNumber": 11,
+    "category": "Korean fieldwork"
+  },
+  {
+    "id": 44,
+    "src": "lab-field-44.webp",
+    "alt": "PACE satellite observation of the Arabian Sea",
+    "sourceFile": "16x9_arabian_PACE_OCI_20240317T083838.png",
+    "category": "Satellite",
+    "displayNumber": 12
   },
   {
     "id": 8,
     "src": "lab-field-08.webp",
     "alt": "Researchers discussing field measurements in Indonesia",
-    "sourceFile": "P1012192.JPG"
+    "sourceFile": "P1012192.JPG",
+    "displayNumber": 13,
+    "category": "Indonesia"
+  },
+  {
+    "id": 42,
+    "src": "lab-field-42.webp",
+    "alt": "Optical laboratory experiment setup",
+    "sourceFile": "20250423_161517.jpg",
+    "category": "Experiments",
+    "displayNumber": 14
+  },
+  {
+    "id": 29,
+    "src": "lab-field-29.webp",
+    "alt": "Presenter discussing remote sensing at an AWOC workshop",
+    "sourceFile": "Tutorials 09.jpg",
+    "category": "AWOC",
+    "displayNumber": 15
   },
   {
     "id": 9,
     "src": "lab-field-09.webp",
     "alt": "Survey equipment on the water near Dokdo",
-    "sourceFile": "IMG_0169.JPG"
+    "sourceFile": "IMG_0169.JPG",
+    "displayNumber": 16,
+    "category": "Korean fieldwork"
+  },
+  {
+    "id": 36,
+    "src": "lab-field-36.webp",
+    "alt": "Sunset over the water during the Hangzhou visit",
+    "sourceFile": "KakaoTalk_20260126_124716403_09.jpg",
+    "category": "Hangzhou",
+    "displayNumber": 17
+  },
+  {
+    "id": 22,
+    "src": "lab-field-22.webp",
+    "alt": "Researchers operating instruments in an agricultural field",
+    "sourceFile": "20260610_142953.jpg",
+    "category": "Agriculture",
+    "displayNumber": 18
   },
   {
     "id": 10,
     "src": "lab-field-10.webp",
     "alt": "PACE satellite view of the California coast",
-    "sourceFile": "16x9_california_PACE_OCI_20240401T204628.png"
+    "sourceFile": "16x9_california_PACE_OCI_20240401T204628.png",
+    "displayNumber": 19,
+    "category": "Satellite"
   },
   {
-    "id": 11,
-    "src": "lab-field-11.webp",
-    "alt": "Research team preparing equipment aboard a boat",
-    "sourceFile": "IMG_1091.JPG"
+    "id": 39,
+    "src": "lab-field-39.webp",
+    "alt": "Researchers visiting rooftop satellite antennas",
+    "sourceFile": "KakaoTalk_20260126_124146281_06.jpg",
+    "category": "Hangzhou",
+    "displayNumber": 20
+  },
+  {
+    "id": 26,
+    "src": "lab-field-26.webp",
+    "alt": "Conference presentation at AWOC 2025",
+    "sourceFile": "1763451939467.jpg",
+    "category": "AWOC",
+    "displayNumber": 21
   },
   {
     "id": 12,
     "src": "lab-field-12.webp",
     "alt": "Researchers setting up instruments beside the sea",
-    "sourceFile": "IMG_1272.JPG"
+    "sourceFile": "IMG_1272.JPG",
+    "displayNumber": 22,
+    "category": "Indonesia"
+  },
+  {
+    "id": 46,
+    "src": "lab-field-46.webp",
+    "alt": "Ocean-color structures observed from space",
+    "sourceFile": "16x9_northsea_PACE_OCI_20240322T114404.png",
+    "category": "Satellite",
+    "displayNumber": 23
+  },
+  {
+    "id": 24,
+    "src": "lab-field-24.webp",
+    "alt": "Researcher crossing the tidal flats during fieldwork",
+    "sourceFile": "20260205_105851.jpg",
+    "category": "Gomso",
+    "displayNumber": 24
+  },
+  {
+    "id": 33,
+    "src": "lab-field-33.webp",
+    "alt": "Presentation on satellite water-quality observations",
+    "sourceFile": "KakaoTalk_20260123_194621972_10.jpg",
+    "category": "Hangzhou",
+    "displayNumber": 25
   },
   {
     "id": 13,
     "src": "lab-field-13.webp",
     "alt": "Small survey boat off Dokdo",
-    "sourceFile": "IMG_0225.JPG"
+    "sourceFile": "IMG_0225.JPG",
+    "displayNumber": 26,
+    "category": "Korean fieldwork"
+  },
+  {
+    "id": 43,
+    "src": "lab-field-43.webp",
+    "alt": "Laboratory measurements of a water sample",
+    "sourceFile": "20250623_113745.jpg",
+    "category": "Experiments",
+    "displayNumber": 27
+  },
+  {
+    "id": 30,
+    "src": "lab-field-30.webp",
+    "alt": "At the COSPAR conference venue",
+    "sourceFile": "KakaoTalk_20260812_002821362.jpg",
+    "category": "COSPAR",
+    "displayNumber": 28
   },
   {
     "id": 14,
     "src": "lab-field-14.webp",
     "alt": "PACE satellite view of the Pacific Northwest",
-    "sourceFile": "16x9_pacificNW_PACE_OCI_20240418T205200.png"
+    "sourceFile": "16x9_pacificNW_PACE_OCI_20240418T205200.png",
+    "displayNumber": 29,
+    "category": "Satellite"
   },
   {
-    "id": 15,
-    "src": "lab-field-15.webp",
-    "alt": "Researchers preparing coastal survey instruments",
-    "sourceFile": "IMG_1108.JPG"
+    "id": 34,
+    "src": "lab-field-34.webp",
+    "alt": "Researchers visiting a science exhibition in Hangzhou",
+    "sourceFile": "KakaoTalk_20260123_194621972_29.jpg",
+    "category": "Hangzhou",
+    "displayNumber": 30
   },
   {
-    "id": 16,
-    "src": "lab-field-16.webp",
-    "alt": "Field measurements in shallow coastal water",
-    "sourceFile": "IMG_1407.JPG"
+    "id": 25,
+    "src": "lab-field-25.webp",
+    "alt": "Optical measurement equipment on a tidal flat",
+    "sourceFile": "20260205_114014.jpg",
+    "category": "Gomso",
+    "displayNumber": 31
   },
   {
     "id": 17,
     "src": "lab-field-17.webp",
     "alt": "Team preparing equipment at Dokdo harbor",
-    "sourceFile": "IMG_0280.JPG"
+    "sourceFile": "IMG_0280.JPG",
+    "displayNumber": 32,
+    "category": "Korean fieldwork"
   },
   {
-    "id": 18,
-    "src": "lab-field-18.webp",
-    "alt": "Research team together during fieldwork in Indonesia",
-    "sourceFile": "IMG_1106.JPG"
+    "id": 45,
+    "src": "lab-field-45.webp",
+    "alt": "PACE satellite view of Italy and the Mediterranean",
+    "sourceFile": "16x9_europe_PACE_OCI_20240414T115838.png",
+    "category": "Satellite",
+    "displayNumber": 33
+  },
+  {
+    "id": 28,
+    "src": "lab-field-28.webp",
+    "alt": "Speaker presenting during an AWOC workshop",
+    "sourceFile": "Tutorials 03.jpg",
+    "category": "AWOC",
+    "displayNumber": 34
+  },
+  {
+    "id": 40,
+    "src": "lab-field-40.webp",
+    "alt": "Laboratory optical measurement instruments",
+    "sourceFile": "20250225_151833.jpg",
+    "category": "Experiments",
+    "displayNumber": 35
   },
   {
     "id": 19,
     "src": "lab-field-19.webp",
     "alt": "Researchers preparing equipment at Gomso Bay",
-    "sourceFile": "20260205_114613.jpg"
+    "sourceFile": "20260205_114613.jpg",
+    "displayNumber": 36,
+    "category": "Korean fieldwork"
   },
   {
-    "id": 20,
-    "src": "lab-field-20.webp",
-    "alt": "Island and coastal waters during an Indonesian field survey",
-    "sourceFile": "IMG_1116.JPG"
+    "id": 37,
+    "src": "lab-field-37.webp",
+    "alt": "Presentation on satellite observation of oil spills",
+    "sourceFile": "KakaoTalk_20260123_192324850_01.jpg",
+    "category": "Hangzhou",
+    "displayNumber": 37
+  },
+  {
+    "id": 47,
+    "src": "lab-field-47.webp",
+    "alt": "Swirling patterns in ocean-color satellite imagery",
+    "sourceFile": "16x9_zoomed_northAtl_PACE_OCI_20240602T141531.png",
+    "category": "Satellite",
+    "displayNumber": 38
+  },
+  {
+    "id": 35,
+    "src": "lab-field-35.webp",
+    "alt": "Discussion of ocean-color observations in Hangzhou",
+    "sourceFile": "KakaoTalk_20260126_124146281_09.jpg",
+    "category": "Hangzhou",
+    "displayNumber": 39
+  },
+  {
+    "id": 38,
+    "src": "lab-field-38.webp",
+    "alt": "Scientific exchange meeting in Hangzhou",
+    "sourceFile": "KakaoTalk_20260123_194621972_02.jpg",
+    "category": "Hangzhou",
+    "displayNumber": 40
   }
 ]
