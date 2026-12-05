@@ -1,5 +1,5 @@
 const fs=require('node:fs');
-const nav='<nav class="lab-nav" aria-label="주 메뉴"><a class="lab-word" href="lab.html">QureosLab<span> / PNU</span></a><div><a href="lab.html#research">Research</a><a href="lab-papers.html">Papers</a><a href="lab-service.html">Service</a><a href="lab.html#people">People</a><a class="workspace" href="2027.html" target="_blank" rel="noopener">과제관리 2027</a></div></nav>';
+const nav='<nav class="lab-nav" aria-label="주 메뉴"><a class="lab-word" href="lab.html">QureosLab<span> / PNU</span></a><div><a href="lab.html#research">Research</a><a href="lab-papers.html">Papers</a><a href="lab-service.html">Service</a><a href="lab.html#people">People</a></div></nav>';
 for(const name of ['papers','service']){
  let s=fs.readFileSync(name+'.html','utf8');
  s=s.replace(/<nav class="nav"[\s\S]*?<\/nav>/,nav).replace('</head>','<link rel="stylesheet" href="lab.css"></head>');
@@ -24,7 +24,7 @@ const html='<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta nam
 <div class="members"><h3>Research team</h3><p class="member-names">Seungil Baek · Sooyoon Koh · Hanif Diastomo · Ni Putu Praja Chintya · Yujin Jeong · Jong-Hyuk Lee · Kyoung-seok Kwak · Philip Kim · Minsu Kim · Aran Lee</p><details><summary>학생 및 졸업생 소개 더 보기</summary><p><strong>Part-time</strong><br>이미희 · 박종수 · 김희수 · 조광래 · 김성수 · 최종문 · 박형구 · 박수호</p><p><strong>Undergraduate</strong><br>Jiwon Lee · Jongbeom Jeon · Jihwan Hwang</p><p><strong>Alumni</strong><br>옥재혁 · Gi-seong Jeon</p></details><p class="source-note">기존 연구실 홈페이지에 공개된 구성원 소개 기준입니다.</p></div>
 </section>
 <section class="field-section"><img src="lab-activity.jpg" alt="기존 홈페이지에 소개된 연구실 현장조사 활동" loading="lazy"><div><p class="eyebrow">IN THE FIELD</p><h2>현장에서 시작하는 연구</h2><p>갯벌과 연안, 산림과 농경지에서 얻은 현장 관측을 위성·항공·드론 자료와 연결합니다.</p><p class="field-list">갯벌 현장조사 · 울릉도와 독도 · 항공 적조 모니터링<br>농림위성 알고리즘 개발 · 적조 선박조사 · 인도네시아 연안조사</p></div></section>
-<section class="lab-contact" id="contact"><div><p class="eyebrow">CONTACT</p><h2>연구실을 만나보세요.</h2><p>부산대학교 사회환경시스템공학과<br>교수연구실 · 건설관(401동) 505호</p></div><div><a class="contact-mail" href="mailto:wonkook@pusan.ac.kr">wonkook@pusan.ac.kr</a><p><a href="tel:+82515102353">051-510-2353</a></p><a class="lab-button yellow" href="2027.html" target="_blank" rel="noopener">2027 과제관리 페이지</a></div></section>
-</main><footer class="lab-footer"><strong>QureosLab</strong><span>부산대학교 정량적 원격탐사 연구실</span><a href="2027.html" target="_blank" rel="noopener">과제관리</a></footer></div></body></html>`;
+<section class="lab-contact" id="contact"><div><p class="eyebrow">CONTACT</p><h2>연구실을 만나보세요.</h2><p>부산대학교 사회환경시스템공학과<br>교수연구실 · 건설관(401동) 505호</p></div><div><a class="contact-mail" href="mailto:wonkook@pusan.ac.kr">wonkook@pusan.ac.kr</a><p><a href="tel:+82515102353">051-510-2353</a></p></div></section>
+</main><footer class="lab-footer"><strong>QureosLab</strong><span>부산대학교 정량적 원격탐사 연구실</span></footer></div></body></html>`;
 fs.writeFileSync('lab.html',html);
 console.log('Created lab home and Papers/Service pages.');
