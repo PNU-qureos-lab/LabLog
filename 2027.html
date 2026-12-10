@@ -1981,9 +1981,6 @@
           ];
           fields.forEach(function (f) {
             var td = cell(row[f]);
-            if (tableId === "tbl-conferences") {
-              td.querySelectorAll("a").forEach(function (a) { a.contentEditable = "false"; });
-            }
             td.dataset.field = f;
             td.dataset.index = String(idx);
             if (f === "name") {
@@ -2031,6 +2028,9 @@
           var tr = document.createElement("tr");
           fields.forEach(function (f) {
             var td = cell(row[f]);
+            if (tableId === "tbl-conferences") {
+              td.querySelectorAll("a").forEach(function (a) { a.contentEditable = "false"; });
+            }
             td.dataset.list = listKey;
             td.dataset.field = f;
             td.dataset.index = String(idx);
