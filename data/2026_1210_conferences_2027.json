@@ -1,0 +1,706 @@
+{
+  "verifiedAt": "2026-12-10",
+  "scope": "주최기관·학회 공식 공지에서 2027년 개최를 확인한 국제학회·심포지엄·전문가 회의. 참가 확정 목록이 아니며 전 세계 행사의 완전한 목록을 보장하지 않음.",
+  "deadlinePolicy": "초록·논문 제출과 참가 등록을 구분. 미확인은 확인 가능한 공식 마감 정보를 확보하지 못했다는 뜻. 잠정 날짜와 월만 공지된 경우 그대로 표기. 시각은 주최 측 표기 기준이며 한국 시각으로 환산하지 않음.",
+  "pendingSeries": [
+    "Ocean Optics: 2027년 개최 공지 미확인",
+    "Ocean Sciences Meeting: 2027년 개최 공지 미확인",
+    "SPIE Remote Sensing 2027, ICES ASC 2027, AWOC 2027: 이번 조사에서 공식 개최 정보 미확인"
+  ],
+  "exclusions": [
+    "COSPAR 7th Symposium: 우주 생명과학 중심으로 요청 분야 연관성이 낮아 제외",
+    "ISRSE 41은 ISPRS Geospatial Week와 통합한 한 행으로 기록",
+    "학술 주최기관이 검증되지 않은 행사 집계 사이트의 자동 생성 학회 제외"
+  ],
+  "events": [
+    {
+      "name": "XMAS 2027 — Xiamen Symposium on Marine Environmental Sciences",
+      "start": "2027-01-12",
+      "end": "2027-01-15",
+      "place": "중국 샤먼",
+      "topics": "해양과학·해양생태",
+      "url": "https://mel-xmas.net/",
+      "deadline": "초록: 2026-07-21 23:59 (GMT+8, 연장·마감); 조기등록: 2026-10-15 (마감); 일반등록: 미확인",
+      "sources": [
+        "https://mel-xmas.net/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "MARIS-AI 2027 — Marine AI and Robotics for Innovation and Sustainability",
+      "start": "2027-01-20",
+      "end": "2027-01-21",
+      "place": "UAE 아부다비",
+      "topics": "해양 AI·생물다양성",
+      "url": "https://sites.google.com/view/maris-ai2027/home",
+      "deadline": "초록: 2026-11-07 (연장·마감); 논문: 2026-11-30 (마감); 최종원고: 2026-12-31; 등록: 미확인",
+      "sources": [
+        "https://sites.google.com/view/maris-ai2027/home"
+      ],
+      "role": ""
+    },
+    {
+      "name": "PCP 2027 — 5th EuroSDR Workshop on Point Cloud Processing",
+      "start": "2027-02-04",
+      "end": "2027-02-05",
+      "place": "독일 슈투트가르트",
+      "topics": "포인트클라우드·사진측량",
+      "url": "https://pcp.ifp.uni-stuttgart.de/",
+      "deadline": "초록: 2026-11-01 (마감); 등록: 2027-01-22 (정원 충족 시 조기 종료)",
+      "sources": [
+        "https://pcp.ifp.uni-stuttgart.de/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "Geo Week 2027",
+      "start": "2027-02-23",
+      "end": "2027-02-25",
+      "place": "미국 솔트레이크시티",
+      "topics": "GIS·LiDAR·지리공간 산업",
+      "url": "https://www.geo-week.com/",
+      "deadline": "발표 신청·등록: 미확인",
+      "sources": [
+        "https://www.geo-week.com/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "ASLO Aquatic Sciences Meeting 2027",
+      "start": "2027-02-28",
+      "end": "2027-03-05",
+      "place": "푸에르토리코 산후안",
+      "topics": "해양·수생생태·조류",
+      "url": "https://www.aslo.org/san-juan-2027/",
+      "deadline": "일반 초록: 2026-09-21 (마감); Late-breaking 포스터: 2027-01-19 23:59 (미국 CST, 사전 등록 필요); 일반등록: 미확인",
+      "sources": [
+        "https://www.aslo.org/san-juan-2027/",
+        "https://www.aslo.org/san-juan-2027/late-breaking-posters/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "7th iLEAPS Science Conference",
+      "start": "2027-03-01",
+      "end": "2027-03-05",
+      "place": "일본 히로시마",
+      "topics": "탄소순환·생태계·원격탐사",
+      "url": "https://biz.knt.co.jp/ileaps2027/",
+      "deadline": "초록: 2026-12-23 23:59 (JST); 조기등록: 2026-12-18 23:59 (JST); 일반등록: 2027-02-05 (비자 지원 필요 시 2027-01-11)",
+      "sources": [
+        "https://biz.knt.co.jp/ileaps2027/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "Pacific Rim Geospatial Conference 2027",
+      "start": "2027-03-10",
+      "end": "2027-03-11",
+      "place": "미국 하와이 호놀룰루",
+      "topics": "GIS·지리공간",
+      "url": "https://higicc.org/event-6906005",
+      "deadline": "초록·등록: 미확인",
+      "sources": [
+        "https://higicc.org/event-6906005"
+      ],
+      "role": ""
+    },
+    {
+      "name": "IOCGM 2027 — International Online Conference on Geomatics",
+      "start": "2027-03-17",
+      "end": "2027-03-18",
+      "place": "온라인 (CET)",
+      "topics": "GIS·원격탐사·사진측량",
+      "url": "https://sciforum.net/event/IOCGM2027",
+      "deadline": "초록: 2027-01-04 (연장); 등록: 미확인",
+      "sources": [
+        "https://sciforum.net/event/IOCGM2027"
+      ],
+      "role": ""
+    },
+    {
+      "name": "Gordon Research Conference: Polar Marine Science",
+      "start": "2027-03-21",
+      "end": "2027-03-26",
+      "place": "미국 캘리포니아 옥스나드",
+      "topics": "극지해양·해양생태계",
+      "url": "https://www.grc.org/polar-marine-science-conference/2027/",
+      "deadline": "참가 신청: 2027-02-21 (정원 충족 시 조기 종료)",
+      "sources": [
+        "https://www.grc.org/polar-marine-science-conference/2027/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "EGU General Assembly 2027",
+      "start": "2027-04-04",
+      "end": "2027-04-09",
+      "place": "오스트리아 빈 / 온라인",
+      "topics": "해양·원격탐사·탄소·생태계",
+      "url": "https://www.egu27.eu/",
+      "deadline": "초록: 2027-01-12 13:00 (CET); 조기등록: 2027-03-08 (공식 페이지 시간대 표기 재확인 필요); 일반등록: 미확인",
+      "sources": [
+        "https://www.egu27.eu/",
+        "https://www.egu27.eu/about/deadlines_and_milestones.html"
+      ],
+      "role": ""
+    },
+    {
+      "name": "60th Photogrammetric Week (PhoWo 2027)",
+      "start": "2027-04-06",
+      "end": "2027-04-09",
+      "place": "독일 슈투트가르트",
+      "topics": "사진측량·원격탐사",
+      "url": "https://phowo.ifp.uni-stuttgart.de/",
+      "deadline": "발표 신청·등록: 미확인",
+      "sources": [
+        "https://phowo.ifp.uni-stuttgart.de/",
+        "https://isprs.org/calendar/2027.aspx"
+      ],
+      "role": ""
+    },
+    {
+      "name": "2027 Ocean Decade Conference",
+      "start": "2027-04-07",
+      "end": "2027-04-09",
+      "place": "브라질 리우데자네이루",
+      "topics": "해양과학·해양생태·해양정책",
+      "url": "https://oceandecade.org/events/2027-ocean-decade-conference/",
+      "deadline": "참가 신청·등록: 미확인",
+      "sources": [
+        "https://oceandecade.org/events/2027-ocean-decade-conference/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "7th Joint International Symposium on Deformation Monitoring (JISDM 2027)",
+      "start": "2027-04-14",
+      "end": "2027-04-16",
+      "place": "네덜란드 델프트",
+      "topics": "사진측량·위성·측지",
+      "url": "https://jisdm2027.tudelft.nl/",
+      "deadline": "초록·논문: 2027-01-07; 조기등록: 2027-02-19; 일반등록: 2027-03-31",
+      "sources": [
+        "https://jisdm2027.tudelft.nl/",
+        "https://jisdm2027.tudelft.nl/dates"
+      ],
+      "role": ""
+    },
+    {
+      "name": "13th GISTAM",
+      "start": "2027-04-20",
+      "end": "2027-04-22",
+      "place": "이탈리아 로마",
+      "topics": "GIS·지리정보·원격탐사",
+      "url": "https://gistam.scitevents.org/",
+      "deadline": "정규논문 2차: 2026-12-21 → 저자등록 2027-03-01; 초록 트랙: 2027-02-16 → 저자등록 2027-03-10 (제출 AoE); 일반 참가등록: 미확인",
+      "sources": [
+        "https://gistam.scitevents.org/",
+        "https://gistam.scitevents.org/ImportantDates.aspx"
+      ],
+      "role": ""
+    },
+    {
+      "name": "12th WESTPAC / 3rd UN Ocean Decade Regional Conference",
+      "start": "2027-04-20",
+      "end": "2027-04-23",
+      "place": "필리핀 마닐라",
+      "topics": "해양과학·해양생태·서태평양",
+      "url": "https://www.iocwestpac2027.com/",
+      "deadline": "초록: 2026-11-30 (연장·마감); 조기등록: 2027-02-06; 일반요금 등록: 2027-03-01 (이후 현장등록, 마닐라 시각)",
+      "sources": [
+        "https://www.iocwestpac2027.com/",
+        "https://iocwestpac2027.com/abstract-submission"
+      ],
+      "role": ""
+    },
+    {
+      "name": "IAF Global Space and Oceans Conference (GSOC 2027)",
+      "start": "2027-05-03",
+      "end": "2027-05-05",
+      "place": "몰디브 (도시 미확인)",
+      "topics": "위성·해양·우주 응용",
+      "url": "https://www.iafastro.org/news/the-call-for-abstracts-for-gsoc-2027-is-now-open.html",
+      "deadline": "초록: 2026-11-13 (공고 기준·마감); 등록: 미확인",
+      "sources": [
+        "https://www.iafastro.org/news/the-call-for-abstracts-for-gsoc-2027-is-now-open.html"
+      ],
+      "role": ""
+    },
+    {
+      "name": "GeoHab 2027",
+      "start": "2027-05-03",
+      "end": "2027-05-06",
+      "place": "뉴질랜드 파이히아, Bay of Islands",
+      "topics": "해저서식지·해양생태·매핑",
+      "url": "https://confer.eventsair.com/geohab2027/",
+      "deadline": "초록: 2027-01-15; 조기·발표자등록: 2027-03-12; 일반등록: 미확인",
+      "sources": [
+        "https://confer.eventsair.com/geohab2027/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "FIMEC 2027 — Fisheries Management in an Ecosystem Context",
+      "start": "2027-05-10",
+      "end": "2027-05-13",
+      "place": "말레이시아 페낭",
+      "topics": "해양생태계·수산관리",
+      "url": "https://meetings.pices.int/meetings/international/2027/FIMEC/scope",
+      "deadline": "초록·등록: 미확인",
+      "sources": [
+        "https://meetings.pices.int/meetings/international/2027/FIMEC/scope"
+      ],
+      "role": ""
+    },
+    {
+      "name": "PHEDCS 2027 — Photogrammetry, Geospatial Technologies, Mining and Digital Engineering",
+      "start": "2027-05-12",
+      "end": "2027-05-13",
+      "place": "카자흐스탄 오스케멘",
+      "topics": "환경 사진측량·원격탐사",
+      "url": "https://isprs.org/calendar/2027.aspx",
+      "deadline": "초록·등록: 미확인",
+      "sources": [
+        "https://isprs.org/calendar/2027.aspx"
+      ],
+      "role": ""
+    },
+    {
+      "name": "International Conference CARBON",
+      "start": "2027-05-18",
+      "end": "2027-05-21",
+      "place": "프랑스 라로셸",
+      "topics": "블루카본·탄소순환",
+      "url": "https://lienss.univ-larochelle.fr/International-Conference-CARBON",
+      "deadline": "초록·등록: 미확인",
+      "sources": [
+        "https://lienss.univ-larochelle.fr/International-Conference-CARBON"
+      ],
+      "role": ""
+    },
+    {
+      "name": "International Symposium on Remote Sensing (ISRS 2027)",
+      "start": "2027-05-19",
+      "end": "2027-05-21",
+      "place": "대한민국 경주, 소노캄",
+      "topics": "원격탐사·위성",
+      "url": "https://isrs.or.kr/",
+      "deadline": "초록: 2027-02-28; 논문·조기등록: 2027-03-31; 일반등록: 미확인 (2026 공식 프로그램 내 차기대회 안내 기준)",
+      "sources": [
+        "https://isrs.or.kr/",
+        "https://www.rssj.or.jp/isrs2026/_img/ISRS2026Program_asofApril27.pdf"
+      ],
+      "role": ""
+    },
+    {
+      "name": "FIG Working Week 2027",
+      "start": "2027-05-23",
+      "end": "2027-05-27",
+      "place": "노르웨이 스타방에르",
+      "topics": "측량·GIS·사진측량",
+      "url": "https://www.fig.net/fig2027/",
+      "deadline": "초록·논문·등록: 최신 마감일 미확인",
+      "sources": [
+        "https://www.fig.net/fig2027/",
+        "https://fig.net/fig2027/dates.htm"
+      ],
+      "role": ""
+    },
+    {
+      "name": "46th EARSeL Symposium",
+      "start": "2027-06-01",
+      "end": "2027-06-04",
+      "place": "이탈리아 토리노",
+      "topics": "원격탐사·지구관측",
+      "url": "https://symposium.earsel.org/46th-symposium-Turin/",
+      "deadline": "초록: 2026-12-08 (연장·마감); 조기·발표자등록: 2027-03-01; 최종등록: 2027-05-24",
+      "sources": [
+        "https://symposium.earsel.org/46th-symposium-Turin/",
+        "https://earsel.org/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "2nd International Conference on Ostreopsis Development (ICOD 2027)",
+      "start": "2027-06-10",
+      "end": "2027-06-11",
+      "place": "프랑스 비다르",
+      "topics": "유해조류·Ostreopsis",
+      "url": "https://gis-littoral.communaute-paysbasque.fr/icod-2027/",
+      "deadline": "초록: 2027-01-31; 등록: 미확인",
+      "sources": [
+        "https://gis-littoral.communaute-paysbasque.fr/icod-2027/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "30th AGILE / 5th ISDE Young & Early Career Researchers Conference",
+      "start": "2027-06-21",
+      "end": "2027-06-24",
+      "place": "스웨덴 룬드",
+      "topics": "GIS·지리정보과학·디지털지구",
+      "url": "https://agile-gi.eu/conference-2027",
+      "deadline": "정규논문: 2027-01-10; 단편논문·포스터: 2027-02-12 (23:59 CET); 조기등록: 2027-04-30; 일반등록: 2027-06-08",
+      "sources": [
+        "https://agile-gi.eu/conference-2027",
+        "https://agile-gi.eu/conference-2027/important-dates-2027"
+      ],
+      "role": ""
+    },
+    {
+      "name": "OCEANS 2027 Aberdeen",
+      "start": "2027-06-21",
+      "end": "2027-06-24",
+      "place": "영국 스코틀랜드 애버딘",
+      "topics": "해양기술·관측·해양원격탐사",
+      "url": "https://aberdeen27.oceansconference.org/",
+      "deadline": "초록: 2027-01-15; 최종논문: 2027-05-24; 등록: 미확인",
+      "sources": [
+        "https://aberdeen27.oceansconference.org/",
+        "https://aberdeen27.oceansconference.org/important-dates/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "6th Asia-Pacific Coral Reef Symposium (APCRS 2027)",
+      "start": "2027-06-21",
+      "end": "2027-06-25",
+      "place": "말레이시아 코타키나발루",
+      "topics": "산호초·해양생태계",
+      "url": "https://www.apcrs2027.org/",
+      "deadline": "초록: 2026-12-31; 조기등록: 2027-02-28; 일반등록: 2027-04-30 (MYT / UTC+8)",
+      "sources": [
+        "https://www.apcrs2027.org/",
+        "https://www.apcrs2027.org/programme/key-dates"
+      ],
+      "role": ""
+    },
+    {
+      "name": "27th SGEM GeoConference",
+      "start": "2027-07-03",
+      "end": "2027-07-12",
+      "place": "불가리아 알베나",
+      "topics": "지구과학·GIS·원격탐사",
+      "url": "https://www.sgem.org/",
+      "deadline": "초록·조기납부: 2027-03-22; 일반납부: 2027-05-11; 논문: 2027-06-15 (ISPRS 안내 기준, 주최 사이트의 날짜 표시 일시 중단으로 재확인 필요)",
+      "sources": [
+        "https://www.sgem.org/",
+        "https://isprs.org/calendar/2027.aspx",
+        "https://www.sgem.org/dates-deadlines"
+      ],
+      "role": ""
+    },
+    {
+      "name": "NMEA Annual Conference 2027",
+      "start": "2027-07-11",
+      "end": "2027-07-15",
+      "place": "미국 하와이 와이키키",
+      "topics": "해양교육·해양보전",
+      "url": "https://www.marine-ed.org/conference/2027",
+      "deadline": "발표 신청·등록: 미확인",
+      "sources": [
+        "https://www.marine-ed.org/conference/2027"
+      ],
+      "role": ""
+    },
+    {
+      "name": "IEEE IGARSS 2027",
+      "start": "2027-07-11",
+      "end": "2027-07-16",
+      "place": "아이슬란드 레이캬비크",
+      "topics": "원격탐사·위성·해색",
+      "url": "https://2027.ieeeigarss.org/",
+      "deadline": "초록·논문: 2027-01-11; 조기·저자등록: 2027-04-30; 최종논문: 2027-04-30; 일반등록: 미확인",
+      "sources": [
+        "https://2027.ieeeigarss.org/",
+        "https://2027.ieeeigarss.org/important_dates.php"
+      ],
+      "role": ""
+    },
+    {
+      "name": "Esri User Conference 2027",
+      "start": "2027-07-12",
+      "end": "2027-07-16",
+      "place": "미국 샌디에이고",
+      "topics": "GIS·공간분석",
+      "url": "https://www.esri.com/en-us/about/events/uc/overview",
+      "deadline": "발표 초록: 접수 종료 (정확한 마감일 미확인); 등록: 미확인",
+      "sources": [
+        "https://www.esri.com/en-us/about/events/uc/overview",
+        "https://www.esri.com/en-us/about/events/uc/get-involved/call-for-presentations"
+      ],
+      "role": ""
+    },
+    {
+      "name": "Hawaiʻi Conservation Conference 2027",
+      "start": "2027-07-13",
+      "end": "2027-07-15",
+      "place": "미국 하와이 와이키키 / 헬루모아",
+      "topics": "해양생태·산호·보전",
+      "url": "https://www.hawaiiconservation.org/conference/2027-cfa/",
+      "deadline": "초록: 2027-01-22 (수정 마감 01-29); 등록: 미확인",
+      "sources": [
+        "https://www.hawaiiconservation.org/conference/2027-cfa/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "33rd International Cartographic Conference (ICC 2027)",
+      "start": "2027-07-18",
+      "end": "2027-07-23",
+      "place": "폴란드 바르샤바",
+      "topics": "GIS·지도학·지리공간",
+      "url": "https://icc2027.org/",
+      "deadline": "초록: 2026-12-16 (연장); 정규논문: 2026-12-04 (연장·마감); 등록: 미확인",
+      "sources": [
+        "https://icc2027.org/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "Global Smart Cities Summit / 5th International Conference on Urban Informatics",
+      "start": "2027-07-20",
+      "end": "2027-07-23",
+      "place": "홍콩 구룡",
+      "topics": "GIS·GeoAI·도시 원격탐사",
+      "url": "https://www.isocui.org/",
+      "deadline": "초록·논문·등록: 미확인",
+      "sources": [
+        "https://www.isocui.org/",
+        "https://isprs.org/calendar/2027.aspx"
+      ],
+      "role": ""
+    },
+    {
+      "name": "24th AOGS Annual Meeting",
+      "start": "2027-07-25",
+      "end": "2027-07-30",
+      "place": "싱가포르, Sands Expo",
+      "topics": "해양·지구과학·원격탐사",
+      "url": "https://asiaoceania.org/AOGS2027/Home",
+      "deadline": "초록: 2027-01-15 23:59 (SGT); 조기·저자등록: 2027-04-16; 사전 일반등록: 2027-07-24; 현장등록: 07-25~30",
+      "sources": [
+        "https://asiaoceania.org/AOGS2027/Home",
+        "https://asiaoceania.org/AOGS2027/Attendees-Key-Dates"
+      ],
+      "role": ""
+    },
+    {
+      "name": "FOSS4G 2027",
+      "start": "2027-08-23",
+      "end": "2027-08-29",
+      "place": "영국 브리스틀",
+      "topics": "오픈소스 GIS·지리공간",
+      "url": "https://2027.foss4g.org/",
+      "deadline": "발표 신청·등록 마감: 미발표 (등록 개시 2027-01)",
+      "sources": [
+        "https://2027.foss4g.org/",
+        "https://2027.foss4g.org/attend/register"
+      ],
+      "role": ""
+    },
+    {
+      "name": "9th European Phycological Congress (EPC 2027)",
+      "start": "2027-08-30",
+      "end": "2027-09-03",
+      "place": "폴란드 크라쿠프",
+      "topics": "조류·해양생태·algal bloom",
+      "url": "https://www.9epc.pl/",
+      "deadline": "초록: 2027-04-01; 조기등록: 2027-03-31; 후기등록: 2027-07 (일자 미발표)",
+      "sources": [
+        "https://www.9epc.pl/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "15th International Fossil Coral and Reef Society Symposium (IFCRS 2027)",
+      "start": "2027-09-06",
+      "end": "2027-09-08",
+      "place": "프랑스 툴루즈",
+      "topics": "산호·산호초·고생태",
+      "url": "https://ifcrs.org/meetings/2027-international-meeting/index.html",
+      "deadline": "초록·조기등록: 2027-06-01; 일반등록: 미확인",
+      "sources": [
+        "https://ifcrs.org/meetings/2027-international-meeting/index.html"
+      ],
+      "role": ""
+    },
+    {
+      "name": "Southern Ocean Observing System (SOOS) Symposium 2027",
+      "start": "2027-09-06",
+      "end": "2027-09-10",
+      "place": "이탈리아 나폴리",
+      "topics": "남극해·해양관측·해양생태",
+      "url": "https://soos.aq/activities/soos-symposium/soos-symposium-2027",
+      "deadline": "초록·등록: 추후 공지",
+      "sources": [
+        "https://soos.aq/activities/soos-symposium/soos-symposium-2027"
+      ],
+      "role": ""
+    },
+    {
+      "name": "OCEANS 2027 Anchorage",
+      "start": "2027-09-13",
+      "end": "2027-09-16",
+      "place": "미국 알래스카 앵커리지",
+      "topics": "해양기술·관측·해양원격탐사",
+      "url": "https://anchorage27.oceansconference.org/",
+      "deadline": "초록·논문·등록: 미확인",
+      "sources": [
+        "https://anchorage27.oceansconference.org/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "ISPRS Geospatial Week 2027 / 41st ISRSE",
+      "start": "2027-09-19",
+      "end": "2027-09-24",
+      "place": "폴란드 바르샤바",
+      "topics": "사진측량·GIS·원격탐사",
+      "url": "https://www.gsw2027.pl/",
+      "deadline": "정규논문: 2027-04-15; 확장초록: 2027-05-15; 조기등록: 2027-04-15; 후기 사전등록: 2027-09-15 (현장등록 가능)",
+      "sources": [
+        "https://www.gsw2027.pl/",
+        "https://www.gsw2027.pl/calls.html",
+        "https://www.gsw2027.pl/registration.html"
+      ],
+      "role": ""
+    },
+    {
+      "name": "EUMETSAT Meteorological Satellite Conference 2027",
+      "start": "2027-09-20",
+      "end": "2027-09-24",
+      "place": "포르투갈 리스본",
+      "topics": "위성·기상·해양관측",
+      "url": "https://www.eumetsat.int/eumetsat-meteorological-satellite-conference-2027",
+      "deadline": "초록·등록: 미확인",
+      "sources": [
+        "https://www.eumetsat.int/eumetsat-meteorological-satellite-conference-2027",
+        "https://www.eumetsat.int/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "7th International Ocean Colour Science Meeting (IOCS 2027)",
+      "start": "2027-09-21",
+      "end": "2027-09-24",
+      "place": "중국 항저우",
+      "topics": "해색·해양광학·위성",
+      "url": "https://iocs.ioccg.org/",
+      "deadline": "초록·등록: 미발표 (단기강좌 09-20 별도)",
+      "sources": [
+        "https://iocs.ioccg.org/",
+        "https://ioccg.org/2026/11/nov-2026/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "60th European Marine Biology Symposium (EMBS 2027)",
+      "start": "2027-09-27",
+      "end": "2027-09-30",
+      "place": "독일 킬",
+      "topics": "해양생물·해양생태계",
+      "url": "https://www.embs-symposium.com/",
+      "deadline": "초록·등록: 추후 공지",
+      "sources": [
+        "https://www.embs-symposium.com/"
+      ],
+      "role": ""
+    },
+    {
+      "name": "78th International Astronautical Congress (IAC 2027)",
+      "start": "2027-09-27",
+      "end": "2027-10-01",
+      "place": "폴란드 포즈난",
+      "topics": "위성·지구관측·우주 응용",
+      "url": "https://www.iafastro.org/assets/files/events/iac/2027/IAC%202027%20Call%20for%20Papers_V2_Nov.pdf",
+      "deadline": "초록: 2027-02-28 23:59 (CET); 등록: 미확인",
+      "sources": [
+        "https://www.iafastro.org/assets/files/events/iac/2027/IAC%202027%20Call%20for%20Papers_V2_Nov.pdf"
+      ],
+      "role": ""
+    },
+    {
+      "name": "48th Asian Conference on Remote Sensing (ACRS 2027)",
+      "start": "2027-10-11",
+      "end": "2027-10-15",
+      "place": "태국 방콕",
+      "topics": "원격탐사·위성·GIS",
+      "url": "https://isprs.org/calendar/2027.aspx",
+      "deadline": "초록·논문·등록: 미확인",
+      "sources": [
+        "https://isprs.org/calendar/2027.aspx"
+      ],
+      "role": ""
+    },
+    {
+      "name": "22nd International Conference on Harmful Algae (ICHA 2027)",
+      "start": "2027-10-18",
+      "end": "2027-10-22",
+      "place": "영국 스코틀랜드 애버딘",
+      "topics": "유해조류·algal bloom",
+      "url": "https://www.icha2027.org/",
+      "deadline": "초록: 2027-04-16 23:00 (GMT); 조기등록: 2027-07-30 (잠정); 일반등록: 2027-09 (잠정·일자 미정)",
+      "sources": [
+        "https://www.icha2027.org/",
+        "https://www.icha2027.org/call-for-abstracts",
+        "https://www.icha2027.org/key-dates"
+      ],
+      "role": ""
+    },
+    {
+      "name": "PICES Annual Meeting 2027",
+      "start": "2027-10-30",
+      "end": "2027-11-04",
+      "place": "중국 샤먼",
+      "topics": "북태평양·해양생태·해양과학",
+      "url": "https://meetings.pices.int/meetings",
+      "deadline": "초록·등록: 미발표 (전용 홈페이지 2027년 개설 예정)",
+      "sources": [
+        "https://meetings.pices.int/meetings"
+      ],
+      "role": ""
+    },
+    {
+      "name": "29th CERF Biennial Conference",
+      "start": "2027-11-07",
+      "end": "2027-11-11",
+      "place": "푸에르토리코 산후안",
+      "topics": "연안·하구·블루카본·생태계",
+      "url": "https://conference.cerf.science/index.php",
+      "deadline": "세션 제안: 2027-01-20 (ET); 일반 초록·등록: 추후 공지",
+      "sources": [
+        "https://conference.cerf.science/index.php",
+        "https://conference.cerf.science/call-for-session-proposals"
+      ],
+      "role": ""
+    },
+    {
+      "name": "9th Congress of the International Society for Applied Phycology (ISAP 2027)",
+      "start": "2027-11-21",
+      "end": "2027-11-26",
+      "place": "호주 퍼스, Murdoch University",
+      "topics": "응용조류학·해조류·탄소",
+      "url": "https://www.appliedphycologysoc.org/page-18223",
+      "deadline": "미니심포지엄 제안: 2027-04-15; 일반 초록·등록: 추후 공지",
+      "sources": [
+        "https://www.appliedphycologysoc.org/page-18223"
+      ],
+      "role": ""
+    },
+    {
+      "name": "AGU Annual Meeting 2027",
+      "start": "2027-12-13",
+      "end": "2027-12-17",
+      "place": "미국 워싱턴 DC / 온라인",
+      "topics": "해양·위성·원격탐사·생태계",
+      "url": "https://www.agu.org/meetings/all-meetings/agu27",
+      "deadline": "초록: 2027-08 (일자 미발표); 등록 마감: 미발표",
+      "sources": [
+        "https://www.agu.org/meetings/all-meetings/agu27"
+      ],
+      "role": ""
+    }
+  ]
+}

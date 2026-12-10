@@ -401,7 +401,7 @@
     .profile-links .panel { min-width:0; }
     @media(max-width:700px) { .profile-links { grid-template-columns:1fr;gap:0; } }
   </style>
-  <link rel="stylesheet" href="2027.css" />
+  <link rel="stylesheet" href="2027.css?v=20261210-conferences" />
 </head>
 <body>
   <nav class="year-nav" aria-label="연도 및 섹션">
@@ -468,6 +468,7 @@
           <button type="button" class="primary" id="btn-add-conf">Add row</button>
         </div>
       </div>
+      <p class="hint conference-note">2026-12-10 조사 · 2027년 개최 확인 행사 51건. 참가 검토용 목록입니다. 신청 마감일은 초록·논문 제출과 참가 등록을 구분하며, 시각은 주최 측 기준입니다. 미확인·미발표·잠정 항목은 공식 링크에서 확인해 주세요. 전 세계 모든 행사를 망라한 목록은 아닙니다.</p>
       <div class="table-wrap">
         <table class="data" id="tbl-conferences">
           <thead>
@@ -475,6 +476,7 @@
               <th>학회</th>
               <th>기간</th>
               <th>장소</th>
+              <th>신청 마감일</th>
               <th>인원 및 역할</th>
               <th class="row-ctrl"></th>
             </tr>
@@ -609,10 +611,11 @@
       var SEED_DATA = {
   "colWidths": {
     "tbl-conferences": [
-      "287px",
-      "287px",
-      "287px",
-      "287px",
+      "320px",
+      "170px",
+      "175px",
+      "340px",
+      "170px",
       "42px"
     ],
     "tbl-extras": [
@@ -662,22 +665,361 @@
   },
   "conferences": [
     {
-      "name": "GEOAI\n",
-      "period": "11.4",
-      "place": "제주 파르나스 호텔",
-      "role": "블루테크 (특별세션 - 풍력)"
+      "name": "<a href=\"https://mel-xmas.net/\" target=\"_blank\" rel=\"noopener noreferrer\">XMAS 2027 — Xiamen Symposium on Marine Environmental Sciences</a><br><small>해양과학·해양생태</small>",
+      "period": "2027-01-12 ~ 2027-01-15",
+      "place": "중국 샤먼",
+      "deadline": "초록: 2026-07-21 23:59 (GMT+8, 연장·마감)<br>조기등록: 2026-10-15 (마감)<br>일반등록: 미확인<br><small><a href=\"https://mel-xmas.net/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
     },
     {
-      "name": "추계 해양학회\n",
-      "period": "11.18(수)~11. 20(금)",
-      "place": "울산 UECO",
-      "role": "특별세션"
+      "name": "<a href=\"https://sites.google.com/view/maris-ai2027/home\" target=\"_blank\" rel=\"noopener noreferrer\">MARIS-AI 2027 — Marine AI and Robotics for Innovation and Sustainability</a><br><small>해양 AI·생물다양성</small>",
+      "period": "2027-01-20 ~ 2027-01-21",
+      "place": "UAE 아부다비",
+      "deadline": "초록: 2026-11-07 (연장·마감)<br>논문: 2026-11-30 (마감)<br>최종원고: 2026-12-31<br>등록: 미확인<br><small><a href=\"https://sites.google.com/view/maris-ai2027/home\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
     },
     {
-      "name": "AWOC",
-      "period": "12.8(화)~9(수)",
-      "place": "일본, 도야마 ",
-      "role": "해양관련 발표 / 교수님, 백승일, 고수윤, 이아란"
+      "name": "<a href=\"https://pcp.ifp.uni-stuttgart.de/\" target=\"_blank\" rel=\"noopener noreferrer\">PCP 2027 — 5th EuroSDR Workshop on Point Cloud Processing</a><br><small>포인트클라우드·사진측량</small>",
+      "period": "2027-02-04 ~ 2027-02-05",
+      "place": "독일 슈투트가르트",
+      "deadline": "초록: 2026-11-01 (마감)<br>등록: 2027-01-22 (정원 충족 시 조기 종료)<br><small><a href=\"https://pcp.ifp.uni-stuttgart.de/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.geo-week.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Geo Week 2027</a><br><small>GIS·LiDAR·지리공간 산업</small>",
+      "period": "2027-02-23 ~ 2027-02-25",
+      "place": "미국 솔트레이크시티",
+      "deadline": "발표 신청·등록: 미확인<br><small><a href=\"https://www.geo-week.com/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.aslo.org/san-juan-2027/\" target=\"_blank\" rel=\"noopener noreferrer\">ASLO Aquatic Sciences Meeting 2027</a><br><small>해양·수생생태·조류</small>",
+      "period": "2027-02-28 ~ 2027-03-05",
+      "place": "푸에르토리코 산후안",
+      "deadline": "일반 초록: 2026-09-21 (마감)<br>Late-breaking 포스터: 2027-01-19 23:59 (미국 CST, 사전 등록 필요)<br>일반등록: 미확인<br><small><a href=\"https://www.aslo.org/san-juan-2027/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://www.aslo.org/san-juan-2027/late-breaking-posters/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://biz.knt.co.jp/ileaps2027/\" target=\"_blank\" rel=\"noopener noreferrer\">7th iLEAPS Science Conference</a><br><small>탄소순환·생태계·원격탐사</small>",
+      "period": "2027-03-01 ~ 2027-03-05",
+      "place": "일본 히로시마",
+      "deadline": "초록: 2026-12-23 23:59 (JST)<br>조기등록: 2026-12-18 23:59 (JST)<br>일반등록: 2027-02-05 (비자 지원 필요 시 2027-01-11)<br><small><a href=\"https://biz.knt.co.jp/ileaps2027/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://higicc.org/event-6906005\" target=\"_blank\" rel=\"noopener noreferrer\">Pacific Rim Geospatial Conference 2027</a><br><small>GIS·지리공간</small>",
+      "period": "2027-03-10 ~ 2027-03-11",
+      "place": "미국 하와이 호놀룰루",
+      "deadline": "초록·등록: 미확인<br><small><a href=\"https://higicc.org/event-6906005\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://sciforum.net/event/IOCGM2027\" target=\"_blank\" rel=\"noopener noreferrer\">IOCGM 2027 — International Online Conference on Geomatics</a><br><small>GIS·원격탐사·사진측량</small>",
+      "period": "2027-03-17 ~ 2027-03-18",
+      "place": "온라인 (CET)",
+      "deadline": "초록: 2027-01-04 (연장)<br>등록: 미확인<br><small><a href=\"https://sciforum.net/event/IOCGM2027\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.grc.org/polar-marine-science-conference/2027/\" target=\"_blank\" rel=\"noopener noreferrer\">Gordon Research Conference: Polar Marine Science</a><br><small>극지해양·해양생태계</small>",
+      "period": "2027-03-21 ~ 2027-03-26",
+      "place": "미국 캘리포니아 옥스나드",
+      "deadline": "참가 신청: 2027-02-21 (정원 충족 시 조기 종료)<br><small><a href=\"https://www.grc.org/polar-marine-science-conference/2027/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.egu27.eu/\" target=\"_blank\" rel=\"noopener noreferrer\">EGU General Assembly 2027</a><br><small>해양·원격탐사·탄소·생태계</small>",
+      "period": "2027-04-04 ~ 2027-04-09",
+      "place": "오스트리아 빈 / 온라인",
+      "deadline": "초록: 2027-01-12 13:00 (CET)<br>조기등록: 2027-03-08 (공식 페이지 시간대 표기 재확인 필요)<br>일반등록: 미확인<br><small><a href=\"https://www.egu27.eu/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://www.egu27.eu/about/deadlines_and_milestones.html\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://phowo.ifp.uni-stuttgart.de/\" target=\"_blank\" rel=\"noopener noreferrer\">60th Photogrammetric Week (PhoWo 2027)</a><br><small>사진측량·원격탐사</small>",
+      "period": "2027-04-06 ~ 2027-04-09",
+      "place": "독일 슈투트가르트",
+      "deadline": "발표 신청·등록: 미확인<br><small><a href=\"https://phowo.ifp.uni-stuttgart.de/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://isprs.org/calendar/2027.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://oceandecade.org/events/2027-ocean-decade-conference/\" target=\"_blank\" rel=\"noopener noreferrer\">2027 Ocean Decade Conference</a><br><small>해양과학·해양생태·해양정책</small>",
+      "period": "2027-04-07 ~ 2027-04-09",
+      "place": "브라질 리우데자네이루",
+      "deadline": "참가 신청·등록: 미확인<br><small><a href=\"https://oceandecade.org/events/2027-ocean-decade-conference/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://jisdm2027.tudelft.nl/\" target=\"_blank\" rel=\"noopener noreferrer\">7th Joint International Symposium on Deformation Monitoring (JISDM 2027)</a><br><small>사진측량·위성·측지</small>",
+      "period": "2027-04-14 ~ 2027-04-16",
+      "place": "네덜란드 델프트",
+      "deadline": "초록·논문: 2027-01-07<br>조기등록: 2027-02-19<br>일반등록: 2027-03-31<br><small><a href=\"https://jisdm2027.tudelft.nl/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://jisdm2027.tudelft.nl/dates\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://gistam.scitevents.org/\" target=\"_blank\" rel=\"noopener noreferrer\">13th GISTAM</a><br><small>GIS·지리정보·원격탐사</small>",
+      "period": "2027-04-20 ~ 2027-04-22",
+      "place": "이탈리아 로마",
+      "deadline": "정규논문 2차: 2026-12-21 → 저자등록 2027-03-01<br>초록 트랙: 2027-02-16 → 저자등록 2027-03-10 (제출 AoE)<br>일반 참가등록: 미확인<br><small><a href=\"https://gistam.scitevents.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://gistam.scitevents.org/ImportantDates.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.iocwestpac2027.com/\" target=\"_blank\" rel=\"noopener noreferrer\">12th WESTPAC / 3rd UN Ocean Decade Regional Conference</a><br><small>해양과학·해양생태·서태평양</small>",
+      "period": "2027-04-20 ~ 2027-04-23",
+      "place": "필리핀 마닐라",
+      "deadline": "초록: 2026-11-30 (연장·마감)<br>조기등록: 2027-02-06<br>일반요금 등록: 2027-03-01 (이후 현장등록, 마닐라 시각)<br><small><a href=\"https://www.iocwestpac2027.com/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://iocwestpac2027.com/abstract-submission\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.iafastro.org/news/the-call-for-abstracts-for-gsoc-2027-is-now-open.html\" target=\"_blank\" rel=\"noopener noreferrer\">IAF Global Space and Oceans Conference (GSOC 2027)</a><br><small>위성·해양·우주 응용</small>",
+      "period": "2027-05-03 ~ 2027-05-05",
+      "place": "몰디브 (도시 미확인)",
+      "deadline": "초록: 2026-11-13 (공고 기준·마감)<br>등록: 미확인<br><small><a href=\"https://www.iafastro.org/news/the-call-for-abstracts-for-gsoc-2027-is-now-open.html\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://confer.eventsair.com/geohab2027/\" target=\"_blank\" rel=\"noopener noreferrer\">GeoHab 2027</a><br><small>해저서식지·해양생태·매핑</small>",
+      "period": "2027-05-03 ~ 2027-05-06",
+      "place": "뉴질랜드 파이히아, Bay of Islands",
+      "deadline": "초록: 2027-01-15<br>조기·발표자등록: 2027-03-12<br>일반등록: 미확인<br><small><a href=\"https://confer.eventsair.com/geohab2027/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://meetings.pices.int/meetings/international/2027/FIMEC/scope\" target=\"_blank\" rel=\"noopener noreferrer\">FIMEC 2027 — Fisheries Management in an Ecosystem Context</a><br><small>해양생태계·수산관리</small>",
+      "period": "2027-05-10 ~ 2027-05-13",
+      "place": "말레이시아 페낭",
+      "deadline": "초록·등록: 미확인<br><small><a href=\"https://meetings.pices.int/meetings/international/2027/FIMEC/scope\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://isprs.org/calendar/2027.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">PHEDCS 2027 — Photogrammetry, Geospatial Technologies, Mining and Digital Engineering</a><br><small>환경 사진측량·원격탐사</small>",
+      "period": "2027-05-12 ~ 2027-05-13",
+      "place": "카자흐스탄 오스케멘",
+      "deadline": "초록·등록: 미확인<br><small><a href=\"https://isprs.org/calendar/2027.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://lienss.univ-larochelle.fr/International-Conference-CARBON\" target=\"_blank\" rel=\"noopener noreferrer\">International Conference CARBON</a><br><small>블루카본·탄소순환</small>",
+      "period": "2027-05-18 ~ 2027-05-21",
+      "place": "프랑스 라로셸",
+      "deadline": "초록·등록: 미확인<br><small><a href=\"https://lienss.univ-larochelle.fr/International-Conference-CARBON\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://isrs.or.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">International Symposium on Remote Sensing (ISRS 2027)</a><br><small>원격탐사·위성</small>",
+      "period": "2027-05-19 ~ 2027-05-21",
+      "place": "대한민국 경주, 소노캄",
+      "deadline": "초록: 2027-02-28<br>논문·조기등록: 2027-03-31<br>일반등록: 미확인 (2026 공식 프로그램 내 차기대회 안내 기준)<br><small><a href=\"https://isrs.or.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://www.rssj.or.jp/isrs2026/_img/ISRS2026Program_asofApril27.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.fig.net/fig2027/\" target=\"_blank\" rel=\"noopener noreferrer\">FIG Working Week 2027</a><br><small>측량·GIS·사진측량</small>",
+      "period": "2027-05-23 ~ 2027-05-27",
+      "place": "노르웨이 스타방에르",
+      "deadline": "초록·논문·등록: 최신 마감일 미확인<br><small><a href=\"https://www.fig.net/fig2027/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://fig.net/fig2027/dates.htm\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://symposium.earsel.org/46th-symposium-Turin/\" target=\"_blank\" rel=\"noopener noreferrer\">46th EARSeL Symposium</a><br><small>원격탐사·지구관측</small>",
+      "period": "2027-06-01 ~ 2027-06-04",
+      "place": "이탈리아 토리노",
+      "deadline": "초록: 2026-12-08 (연장·마감)<br>조기·발표자등록: 2027-03-01<br>최종등록: 2027-05-24<br><small><a href=\"https://symposium.earsel.org/46th-symposium-Turin/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://earsel.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://gis-littoral.communaute-paysbasque.fr/icod-2027/\" target=\"_blank\" rel=\"noopener noreferrer\">2nd International Conference on Ostreopsis Development (ICOD 2027)</a><br><small>유해조류·Ostreopsis</small>",
+      "period": "2027-06-10 ~ 2027-06-11",
+      "place": "프랑스 비다르",
+      "deadline": "초록: 2027-01-31<br>등록: 미확인<br><small><a href=\"https://gis-littoral.communaute-paysbasque.fr/icod-2027/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://agile-gi.eu/conference-2027\" target=\"_blank\" rel=\"noopener noreferrer\">30th AGILE / 5th ISDE Young &amp; Early Career Researchers Conference</a><br><small>GIS·지리정보과학·디지털지구</small>",
+      "period": "2027-06-21 ~ 2027-06-24",
+      "place": "스웨덴 룬드",
+      "deadline": "정규논문: 2027-01-10<br>단편논문·포스터: 2027-02-12 (23:59 CET)<br>조기등록: 2027-04-30<br>일반등록: 2027-06-08<br><small><a href=\"https://agile-gi.eu/conference-2027\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://agile-gi.eu/conference-2027/important-dates-2027\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://aberdeen27.oceansconference.org/\" target=\"_blank\" rel=\"noopener noreferrer\">OCEANS 2027 Aberdeen</a><br><small>해양기술·관측·해양원격탐사</small>",
+      "period": "2027-06-21 ~ 2027-06-24",
+      "place": "영국 스코틀랜드 애버딘",
+      "deadline": "초록: 2027-01-15<br>최종논문: 2027-05-24<br>등록: 미확인<br><small><a href=\"https://aberdeen27.oceansconference.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://aberdeen27.oceansconference.org/important-dates/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.apcrs2027.org/\" target=\"_blank\" rel=\"noopener noreferrer\">6th Asia-Pacific Coral Reef Symposium (APCRS 2027)</a><br><small>산호초·해양생태계</small>",
+      "period": "2027-06-21 ~ 2027-06-25",
+      "place": "말레이시아 코타키나발루",
+      "deadline": "초록: 2026-12-31<br>조기등록: 2027-02-28<br>일반등록: 2027-04-30 (MYT / UTC+8)<br><small><a href=\"https://www.apcrs2027.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://www.apcrs2027.org/programme/key-dates\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.sgem.org/\" target=\"_blank\" rel=\"noopener noreferrer\">27th SGEM GeoConference</a><br><small>지구과학·GIS·원격탐사</small>",
+      "period": "2027-07-03 ~ 2027-07-12",
+      "place": "불가리아 알베나",
+      "deadline": "초록·조기납부: 2027-03-22<br>일반납부: 2027-05-11<br>논문: 2027-06-15 (ISPRS 안내 기준, 주최 사이트의 날짜 표시 일시 중단으로 재확인 필요)<br><small><a href=\"https://www.sgem.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://isprs.org/calendar/2027.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a> · <a href=\"https://www.sgem.org/dates-deadlines\" target=\"_blank\" rel=\"noopener noreferrer\">근거 3</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.marine-ed.org/conference/2027\" target=\"_blank\" rel=\"noopener noreferrer\">NMEA Annual Conference 2027</a><br><small>해양교육·해양보전</small>",
+      "period": "2027-07-11 ~ 2027-07-15",
+      "place": "미국 하와이 와이키키",
+      "deadline": "발표 신청·등록: 미확인<br><small><a href=\"https://www.marine-ed.org/conference/2027\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://2027.ieeeigarss.org/\" target=\"_blank\" rel=\"noopener noreferrer\">IEEE IGARSS 2027</a><br><small>원격탐사·위성·해색</small>",
+      "period": "2027-07-11 ~ 2027-07-16",
+      "place": "아이슬란드 레이캬비크",
+      "deadline": "초록·논문: 2027-01-11<br>조기·저자등록: 2027-04-30<br>최종논문: 2027-04-30<br>일반등록: 미확인<br><small><a href=\"https://2027.ieeeigarss.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://2027.ieeeigarss.org/important_dates.php\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.esri.com/en-us/about/events/uc/overview\" target=\"_blank\" rel=\"noopener noreferrer\">Esri User Conference 2027</a><br><small>GIS·공간분석</small>",
+      "period": "2027-07-12 ~ 2027-07-16",
+      "place": "미국 샌디에이고",
+      "deadline": "발표 초록: 접수 종료 (정확한 마감일 미확인)<br>등록: 미확인<br><small><a href=\"https://www.esri.com/en-us/about/events/uc/overview\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://www.esri.com/en-us/about/events/uc/get-involved/call-for-presentations\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.hawaiiconservation.org/conference/2027-cfa/\" target=\"_blank\" rel=\"noopener noreferrer\">Hawaiʻi Conservation Conference 2027</a><br><small>해양생태·산호·보전</small>",
+      "period": "2027-07-13 ~ 2027-07-15",
+      "place": "미국 하와이 와이키키 / 헬루모아",
+      "deadline": "초록: 2027-01-22 (수정 마감 01-29)<br>등록: 미확인<br><small><a href=\"https://www.hawaiiconservation.org/conference/2027-cfa/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://icc2027.org/\" target=\"_blank\" rel=\"noopener noreferrer\">33rd International Cartographic Conference (ICC 2027)</a><br><small>GIS·지도학·지리공간</small>",
+      "period": "2027-07-18 ~ 2027-07-23",
+      "place": "폴란드 바르샤바",
+      "deadline": "초록: 2026-12-16 (연장)<br>정규논문: 2026-12-04 (연장·마감)<br>등록: 미확인<br><small><a href=\"https://icc2027.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.isocui.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Global Smart Cities Summit / 5th International Conference on Urban Informatics</a><br><small>GIS·GeoAI·도시 원격탐사</small>",
+      "period": "2027-07-20 ~ 2027-07-23",
+      "place": "홍콩 구룡",
+      "deadline": "초록·논문·등록: 미확인<br><small><a href=\"https://www.isocui.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://isprs.org/calendar/2027.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://asiaoceania.org/AOGS2027/Home\" target=\"_blank\" rel=\"noopener noreferrer\">24th AOGS Annual Meeting</a><br><small>해양·지구과학·원격탐사</small>",
+      "period": "2027-07-25 ~ 2027-07-30",
+      "place": "싱가포르, Sands Expo",
+      "deadline": "초록: 2027-01-15 23:59 (SGT)<br>조기·저자등록: 2027-04-16<br>사전 일반등록: 2027-07-24<br>현장등록: 07-25~30<br><small><a href=\"https://asiaoceania.org/AOGS2027/Home\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://asiaoceania.org/AOGS2027/Attendees-Key-Dates\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://2027.foss4g.org/\" target=\"_blank\" rel=\"noopener noreferrer\">FOSS4G 2027</a><br><small>오픈소스 GIS·지리공간</small>",
+      "period": "2027-08-23 ~ 2027-08-29",
+      "place": "영국 브리스틀",
+      "deadline": "발표 신청·등록 마감: 미발표 (등록 개시 2027-01)<br><small><a href=\"https://2027.foss4g.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://2027.foss4g.org/attend/register\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.9epc.pl/\" target=\"_blank\" rel=\"noopener noreferrer\">9th European Phycological Congress (EPC 2027)</a><br><small>조류·해양생태·algal bloom</small>",
+      "period": "2027-08-30 ~ 2027-09-03",
+      "place": "폴란드 크라쿠프",
+      "deadline": "초록: 2027-04-01<br>조기등록: 2027-03-31<br>후기등록: 2027-07 (일자 미발표)<br><small><a href=\"https://www.9epc.pl/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://ifcrs.org/meetings/2027-international-meeting/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">15th International Fossil Coral and Reef Society Symposium (IFCRS 2027)</a><br><small>산호·산호초·고생태</small>",
+      "period": "2027-09-06 ~ 2027-09-08",
+      "place": "프랑스 툴루즈",
+      "deadline": "초록·조기등록: 2027-06-01<br>일반등록: 미확인<br><small><a href=\"https://ifcrs.org/meetings/2027-international-meeting/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://soos.aq/activities/soos-symposium/soos-symposium-2027\" target=\"_blank\" rel=\"noopener noreferrer\">Southern Ocean Observing System (SOOS) Symposium 2027</a><br><small>남극해·해양관측·해양생태</small>",
+      "period": "2027-09-06 ~ 2027-09-10",
+      "place": "이탈리아 나폴리",
+      "deadline": "초록·등록: 추후 공지<br><small><a href=\"https://soos.aq/activities/soos-symposium/soos-symposium-2027\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://anchorage27.oceansconference.org/\" target=\"_blank\" rel=\"noopener noreferrer\">OCEANS 2027 Anchorage</a><br><small>해양기술·관측·해양원격탐사</small>",
+      "period": "2027-09-13 ~ 2027-09-16",
+      "place": "미국 알래스카 앵커리지",
+      "deadline": "초록·논문·등록: 미확인<br><small><a href=\"https://anchorage27.oceansconference.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.gsw2027.pl/\" target=\"_blank\" rel=\"noopener noreferrer\">ISPRS Geospatial Week 2027 / 41st ISRSE</a><br><small>사진측량·GIS·원격탐사</small>",
+      "period": "2027-09-19 ~ 2027-09-24",
+      "place": "폴란드 바르샤바",
+      "deadline": "정규논문: 2027-04-15<br>확장초록: 2027-05-15<br>조기등록: 2027-04-15<br>후기 사전등록: 2027-09-15 (현장등록 가능)<br><small><a href=\"https://www.gsw2027.pl/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://www.gsw2027.pl/calls.html\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a> · <a href=\"https://www.gsw2027.pl/registration.html\" target=\"_blank\" rel=\"noopener noreferrer\">근거 3</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.eumetsat.int/eumetsat-meteorological-satellite-conference-2027\" target=\"_blank\" rel=\"noopener noreferrer\">EUMETSAT Meteorological Satellite Conference 2027</a><br><small>위성·기상·해양관측</small>",
+      "period": "2027-09-20 ~ 2027-09-24",
+      "place": "포르투갈 리스본",
+      "deadline": "초록·등록: 미확인<br><small><a href=\"https://www.eumetsat.int/eumetsat-meteorological-satellite-conference-2027\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://www.eumetsat.int/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://iocs.ioccg.org/\" target=\"_blank\" rel=\"noopener noreferrer\">7th International Ocean Colour Science Meeting (IOCS 2027)</a><br><small>해색·해양광학·위성</small>",
+      "period": "2027-09-21 ~ 2027-09-24",
+      "place": "중국 항저우",
+      "deadline": "초록·등록: 미발표 (단기강좌 09-20 별도)<br><small><a href=\"https://iocs.ioccg.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://ioccg.org/2026/11/nov-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.embs-symposium.com/\" target=\"_blank\" rel=\"noopener noreferrer\">60th European Marine Biology Symposium (EMBS 2027)</a><br><small>해양생물·해양생태계</small>",
+      "period": "2027-09-27 ~ 2027-09-30",
+      "place": "독일 킬",
+      "deadline": "초록·등록: 추후 공지<br><small><a href=\"https://www.embs-symposium.com/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.iafastro.org/assets/files/events/iac/2027/IAC%202027%20Call%20for%20Papers_V2_Nov.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">78th International Astronautical Congress (IAC 2027)</a><br><small>위성·지구관측·우주 응용</small>",
+      "period": "2027-09-27 ~ 2027-10-01",
+      "place": "폴란드 포즈난",
+      "deadline": "초록: 2027-02-28 23:59 (CET)<br>등록: 미확인<br><small><a href=\"https://www.iafastro.org/assets/files/events/iac/2027/IAC%202027%20Call%20for%20Papers_V2_Nov.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://isprs.org/calendar/2027.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">48th Asian Conference on Remote Sensing (ACRS 2027)</a><br><small>원격탐사·위성·GIS</small>",
+      "period": "2027-10-11 ~ 2027-10-15",
+      "place": "태국 방콕",
+      "deadline": "초록·논문·등록: 미확인<br><small><a href=\"https://isprs.org/calendar/2027.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.icha2027.org/\" target=\"_blank\" rel=\"noopener noreferrer\">22nd International Conference on Harmful Algae (ICHA 2027)</a><br><small>유해조류·algal bloom</small>",
+      "period": "2027-10-18 ~ 2027-10-22",
+      "place": "영국 스코틀랜드 애버딘",
+      "deadline": "초록: 2027-04-16 23:00 (GMT)<br>조기등록: 2027-07-30 (잠정)<br>일반등록: 2027-09 (잠정·일자 미정)<br><small><a href=\"https://www.icha2027.org/\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://www.icha2027.org/call-for-abstracts\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a> · <a href=\"https://www.icha2027.org/key-dates\" target=\"_blank\" rel=\"noopener noreferrer\">근거 3</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://meetings.pices.int/meetings\" target=\"_blank\" rel=\"noopener noreferrer\">PICES Annual Meeting 2027</a><br><small>북태평양·해양생태·해양과학</small>",
+      "period": "2027-10-30 ~ 2027-11-04",
+      "place": "중국 샤먼",
+      "deadline": "초록·등록: 미발표 (전용 홈페이지 2027년 개설 예정)<br><small><a href=\"https://meetings.pices.int/meetings\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://conference.cerf.science/index.php\" target=\"_blank\" rel=\"noopener noreferrer\">29th CERF Biennial Conference</a><br><small>연안·하구·블루카본·생태계</small>",
+      "period": "2027-11-07 ~ 2027-11-11",
+      "place": "푸에르토리코 산후안",
+      "deadline": "세션 제안: 2027-01-20 (ET)<br>일반 초록·등록: 추후 공지<br><small><a href=\"https://conference.cerf.science/index.php\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a> · <a href=\"https://conference.cerf.science/call-for-session-proposals\" target=\"_blank\" rel=\"noopener noreferrer\">근거 2</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.appliedphycologysoc.org/page-18223\" target=\"_blank\" rel=\"noopener noreferrer\">9th Congress of the International Society for Applied Phycology (ISAP 2027)</a><br><small>응용조류학·해조류·탄소</small>",
+      "period": "2027-11-21 ~ 2027-11-26",
+      "place": "호주 퍼스, Murdoch University",
+      "deadline": "미니심포지엄 제안: 2027-04-15<br>일반 초록·등록: 추후 공지<br><small><a href=\"https://www.appliedphycologysoc.org/page-18223\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
+    },
+    {
+      "name": "<a href=\"https://www.agu.org/meetings/all-meetings/agu27\" target=\"_blank\" rel=\"noopener noreferrer\">AGU Annual Meeting 2027</a><br><small>해양·위성·원격탐사·생태계</small>",
+      "period": "2027-12-13 ~ 2027-12-17",
+      "place": "미국 워싱턴 DC / 온라인",
+      "deadline": "초록: 2027-08 (일자 미발표)<br>등록 마감: 미발표<br><small><a href=\"https://www.agu.org/meetings/all-meetings/agu27\" target=\"_blank\" rel=\"noopener noreferrer\">근거 1</a></small>",
+      "role": ""
     }
   ],
   "extras": [
@@ -723,12 +1065,12 @@
       "author": "프라자",
       "journal": "SCIE / 토목학회지(SCI)",
       "note": "기본연구 / 체크 필요 / 300",
-      "status": "투고<span style=\"font-size: 12.48px;\"> / 리뷰진행<\/span>",
+      "status": "투고<span style=\"font-size: 12.48px;\"> / 리뷰진행</span>",
       "topic": "드론 변화탐지"
     },
     {
-      "author": "<span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">---아래로는 초고X<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-<\/span><span style=\"font-size: 12.48px;\">--<\/span>",
-      "journal": "<span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-----<\/span><span style=\"font-size: 12.48px;\">-<\/span>",
+      "author": "<span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">---아래로는 초고X</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-</span><span style=\"font-size: 12.48px;\">--</span>",
+      "journal": "<span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-----</span><span style=\"font-size: 12.48px;\">-</span>",
       "note": "-----------------------------------------",
       "status": "-----------------------------------------",
       "topic": "-----------------------------------------"
@@ -742,8 +1084,8 @@
     },
     {
       "author": "박형구",
-      "journal": "<span style=\"font-size: 12.48px;\">SCIE / OSJ(1.4) / Q3<\/span>",
-      "note": "<span style=\"font-size: 12.48px;\">X / X / X<\/span>",
+      "journal": "<span style=\"font-size: 12.48px;\">SCIE / OSJ(1.4) / Q3</span>",
+      "note": "<span style=\"font-size: 12.48px;\">X / X / X</span>",
       "status": "자료분석진행",
       "topic": "다분광 수심 추정"
     },
@@ -816,7 +1158,7 @@
       "author": "프라자",
       "journal": "SCIE / RS / Q1",
       "note": "블루테크 / 필요없음 / 0",
-      "status": "억셉<span style=\"font-size: 12.48px;\">/ 26년 06월<\/span>",
+      "status": "억셉<span style=\"font-size: 12.48px;\">/ 26년 06월</span>",
       "topic": "CRESI 개발 적용"
     },
     {
@@ -850,10 +1192,10 @@
       "fPeriod": "\n",
       "fStatus": "\n",
       "name": "농림 BRDF\n",
-      "owner": "<b>[리더] 곽경석<\/b>\n최수현, 이종혁, \n전종범",
+      "owner": "<b>[리더] 곽경석</b>\n최수현, 이종혁, \n전종범",
       "pageLink": "projects/agro_brdf_2027.html",
-      "qDone": "<b>(1차년도-2026)<\/b>\n국내 학술발표 1건\n- 경석 원탐발표",
-      "qGoal": "<b>(1차년도-2026)<\/b> \n국내 학술대회발표:  1건\n<b>(2차년도-2027) <\/b>\n국내논문: 1건\n<b>(3차년도-2028) <\/b>\nSCIE논문: 1건",
+      "qDone": "<b>(1차년도-2026)</b>\n국내 학술발표 1건\n- 경석 원탐발표",
+      "qGoal": "<b>(1차년도-2026)</b> \n국내 학술대회발표:  1건\n<b>(2차년도-2027) </b>\n국내논문: 1건\n<b>(3차년도-2028) </b>\nSCIE논문: 1건",
       "sDone": "종료",
       "sGoal1": "(1) BRDF 자료수집\n(2) BRDF 초기모델 선정\n(3) 알고리즘 검증사이트 선정",
       "sGoal2": "- Sentienl-2 MODIS 등 피복별 데이터 수집\n- Sentinel-2에 적용가능한 NBAR산출 알고리즘 ('26), \n- 현장조사 (김제, 청주, 영덕)\n- 현장조사 (인근- 자주갈수 있는 논밭)"
@@ -864,7 +1206,7 @@
       "fPeriod": "",
       "fStatus": "",
       "name": "산림 \n지형\n보정",
-      "owner": "<b>[리더] 백승일<\/b>\n곽경석, 최수현",
+      "owner": "<b>[리더] 백승일</b>\n곽경석, 최수현",
       "pageLink": "projects/forest_topo_2027.html",
       "qDone": "",
       "qGoal": "과업상 실적 X",
@@ -878,7 +1220,7 @@
       "fPeriod": "N/A",
       "fStatus": "\n",
       "name": "UST21\n\n",
-      "owner": "<b>[리더] 이종혁<\/b>\n백승일",
+      "owner": "<b>[리더] 이종혁</b>\n백승일",
       "pageLink": "projects/goci_harmonize_2027.html",
       "qDone": "-",
       "qGoal": "\n",
@@ -892,7 +1234,7 @@
       "fPeriod": "N/A",
       "fStatus": "\n",
       "name": "수과원\n",
-      "owner": "<b>[리더] 백승일<\/b>",
+      "owner": "<b>[리더] 백승일</b>",
       "pageLink": "",
       "qDone": "-",
       "qGoal": "-",
@@ -906,7 +1248,7 @@
       "fPeriod": "(1) 자카르타(6.21 ~ 29)\n\n",
       "fStatus": "완료",
       "name": "MTCRC\n",
-      "owner": "<b>[리더] 백승일<\/b>\n프라자, 김민수",
+      "owner": "<b>[리더] 백승일</b>\n프라자, 김민수",
       "pageLink": "projects/mtcrc_2027.html",
       "qDone": "(자체) SCIE 1편 (프라자) (Tidung)",
       "qGoal": "과업상 실적 X",
@@ -920,7 +1262,7 @@
       "fPeriod": "(1) 독도\n(5.20~28)\n(2) 독도\n(8.30~9.5)",
       "fStatus": "완료\n\n준비중",
       "name": "독도\n",
-      "owner": "<b>[리더] 이아란<\/b>\n백승일",
+      "owner": "<b>[리더] 이아란</b>\n백승일",
       "pageLink": "projects/dokdo_2027.html",
       "qDone": "(자체) SCIE 1편 (?)",
       "qGoal": "과업상 실적 X",
@@ -934,7 +1276,7 @@
       "fPeriod": "없음",
       "fStatus": "없음",
       "name": "태평양도서\n",
-      "owner": "<b>[리더] 프라자<\/b>\n김민수",
+      "owner": "<b>[리더] 프라자</b>\n김민수",
       "pageLink": "projects/psic_2027.html",
       "qDone": "-",
       "qGoal": "과업상 실적 X",
@@ -948,7 +1290,7 @@
       "fPeriod": "통합조사",
       "fStatus": "미정",
       "name": "대기\n보정\n",
-      "owner": "<b>[리더] 이종혁<\/b>\n곽경석",
+      "owner": "<b>[리더] 이종혁</b>\n곽경석",
       "pageLink": "projects/tidal_ac_2027.html",
       "qDone": "과업 : X  - 2단계 1편\n자체 : SCIE 1편 (이종혁 논문) 이거 안되면 대기보정으로 1편",
       "qGoal": "(1) 논문(S) - 1 - 2단계",
@@ -962,7 +1304,7 @@
       "fPeriod": "MPB 조사",
       "fStatus": "미정",
       "name": "MPB\n",
-      "owner": "<b>[리더] 고수윤<\/b>\n백승일",
+      "owner": "<b>[리더] 고수윤</b>\n백승일",
       "pageLink": "projects/tidal_mpb_2027.html",
       "qDone": "과업 : X - 2단계 1편\n자체 : SCIE 1편 (새로운주제: 고수윤)('27 게재목표)('26 투고목표)",
       "qGoal": "(1) 논문(S) - 1 - 2단계",
@@ -1197,7 +1539,7 @@
       }
 
       function emptyConf() {
-        return { name: "", period: "", place: "", role: "" };
+        return { name: "", period: "", place: "", deadline: "", role: "" };
       }
 
       function emptyPaper() {
@@ -1241,6 +1583,7 @@
               name: r.name != null ? String(r.name) : "",
               period: r.period != null ? String(r.period) : "",
               place: r.place != null ? String(r.place) : "",
+              deadline: r.deadline != null ? String(r.deadline) : "",
               role: r.role != null ? String(r.role) : ""
             };
           }),
@@ -1261,6 +1604,10 @@
             TABLE_IDS.forEach(function (id) {
               outW[id] = Array.isArray(src[id]) ? src[id].map(function (x) { return String(x || ""); }) : [];
             });
+            // Older saved tables have four fields plus the row control.
+            var confWidths = outW["tbl-conferences"];
+            if (confWidths.length === 5) confWidths.splice(3, 0, "340px");
+            if (!confWidths.length) outW["tbl-conferences"] = ["320px", "170px", "175px", "340px", "170px", "42px"];
             return outW;
           })()
         };
@@ -1703,7 +2050,7 @@
       function renderAll() {
         renderYearTitle();
         renderProjects();
-        bindSimpleTable("tbl-conferences", "conferences", ["name", "period", "place", "role"], emptyConf);
+        bindSimpleTable("tbl-conferences", "conferences", ["name", "period", "place", "deadline", "role"], emptyConf);
         bindSimpleTable("tbl-papers-done", "papersDone", ["author", "journal", "topic", "status", "note"], emptyPaper);
         bindSimpleTable("tbl-papers-doing", "papersDoing", ["author", "journal", "topic", "status", "note"], emptyPaper);
         bindSimpleTable("tbl-papers-plan", "papersPlan", ["author", "journal", "topic", "status", "note"], emptyPaper);
@@ -1827,7 +2174,7 @@
         document.getElementById("btn-add-conf").addEventListener("click", function () {
           readDomIntoState();
           state.conferences.push(emptyConf());
-          bindSimpleTable("tbl-conferences", "conferences", ["name", "period", "place", "role"], emptyConf);
+          bindSimpleTable("tbl-conferences", "conferences", ["name", "period", "place", "deadline", "role"], emptyConf);
           enableAllColumnResize();
           queueSave();
         });
