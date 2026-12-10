@@ -62,3 +62,26 @@ assert.equal(saved.conferences[0].deadline,context.state.conferences[0].deadline
 assert.equal(JSON.parse(context.coreJson(saved)).conferences[0].deadline,context.state.conferences[0].deadline);
 assert.equal(context.normalizePayload({}).colWidths['tbl-conferences'].length,6);
 console.log('PASS: 51 sourced events, six columns, legacy widths/rows, deadline edit/save round trip, blank roles.');
+
+// Execute both renderers: shared-cell changes must not break project rendering.
+function fakeElement(){
+ return {children:[],dataset:{},classList:{add(){}},appendChild(el){this.children.push(el);},addEventListener(){},querySelectorAll(){return this.anchors||[];}};
+}
+const bodies={};
+context.document={createElement:fakeElement,querySelector(sel){return bodies[sel]||(bodies[sel]=fakeElement());}};
+context.cell=(value)=>{const el=fakeElement();el.value=value;el.anchors=String(value).includes('<a ')?[{}]:[];return el;};
+context.projectRowCtrl=fakeElement;
+context.removeBtn=fakeElement;
+for(const name of ['computeRowspans','renderProjects','bindSimpleTable']){
+ vm.runInContext(s.match(new RegExp('function '+name+'\\([^]*?\\n      \\}'))[0],context);
+}
+context.renderProjects();
+assert.equal(bodies['#tbl-projects tbody'].children.length,seed.projects.length);
+context.bindSimpleTable('tbl-conferences','conferences',['name','period','place','deadline','role'],context.emptyConf);
+const rendered=bodies['#tbl-conferences tbody'].children;
+assert.equal(rendered.length,51);
+assert(rendered.every(row=>row.children.length===6));
+assert.equal(rendered[0].children[0].anchors[0].contentEditable,'false');
+assert.equal(rendered[0].children[3].value,context.state.conferences[0].deadline);
+console.log('PASS: project and conference renderer execution; six cells and clickable source links.');
+
