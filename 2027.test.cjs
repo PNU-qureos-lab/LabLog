@@ -72,7 +72,7 @@ context.document={createElement:fakeElement,querySelector(sel){return bodies[sel
 context.cell=(value)=>{const el=fakeElement();el.value=value;el.anchors=String(value).includes('<a ')?[{}]:[];return el;};
 context.projectRowCtrl=fakeElement;
 context.removeBtn=fakeElement;
-for(const name of ['computeRowspans','renderProjects','bindSimpleTable']){
+for(const name of ['computeRowspans','renderProjects','formatConferencePeriod','bindSimpleTable']){
  vm.runInContext(s.match(new RegExp('function '+name+'\\([^]*?\\n      \\}'))[0],context);
 }
 context.renderProjects();
@@ -84,4 +84,5 @@ assert(rendered.every(row=>row.children.length===6));
 assert.equal(rendered[0].children[0].anchors[0].contentEditable,'false');
 assert.equal(rendered[0].children[3].value,context.state.conferences[0].deadline);
 console.log('PASS: project and conference renderer execution; six cells and clickable source links.');
-
+assert.equal(context.formatConferencePeriod('2027-01-12 ~ 2027-01-15'),'2027-01-12\n~ 2027-01-15');
+assert.equal(context.formatConferencePeriod('미정'),'미정');

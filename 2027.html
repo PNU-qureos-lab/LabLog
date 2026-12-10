@@ -401,7 +401,7 @@
     .profile-links .panel { min-width:0; }
     @media(max-width:700px) { .profile-links { grid-template-columns:1fr;gap:0; } }
   </style>
-  <link rel="stylesheet" href="2027.css?v=20261210-conferences" />
+  <link rel="stylesheet" href="2027.css?v=20261210-compact" />
 </head>
 <body>
   <nav class="year-nav" aria-label="연도 및 섹션">
@@ -1901,6 +1901,10 @@
 
       function enableColumnResize(table) {
         if (!table) return;
+        if (table.id === "tbl-conferences") {
+          ensureColgroup(table, 6);
+          return; // Responsive CSS owns these widths, including legacy saved widths.
+        }
         var n = countTableColumns(table);
         if (!n) return;
         var cg = ensureColgroup(table, n);
@@ -2020,6 +2024,10 @@
         });
       }
 
+      function formatConferencePeriod(value) {
+        return String(value || "").replace(/^(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})$/, "$1\n~ $2");
+      }
+
       function bindSimpleTable(tableId, listKey, fields, makeEmpty) {
         var tbody = document.querySelector("#" + tableId + " tbody");
         tbody.innerHTML = "";
@@ -2027,7 +2035,7 @@
         rows.forEach(function (row, idx) {
           var tr = document.createElement("tr");
           fields.forEach(function (f) {
-            var td = cell(row[f]);
+            var td = cell(tableId === "tbl-conferences" && f === "period" ? formatConferencePeriod(row[f]) : row[f]);
             if (tableId === "tbl-conferences") {
               td.querySelectorAll("a").forEach(function (a) { a.contentEditable = "false"; });
             }
